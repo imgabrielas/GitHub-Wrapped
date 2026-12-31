@@ -1,0 +1,725 @@
+﻿date;time;month;weekday;hour;repo;sha;message;is_merge;files_changed;lines_added;lines_deleted;code_lines_added;notebooks_changed;main_file_type
+2026-06-24;13:46:37;6;Wednesday;13;py-playground;89b1fce0de;first math commit;0;1;22;0;22;0;py
+2026-06-24;14:07:23;6;Wednesday;14;py-playground;8c6c10c748;Add recursive binary treen;0;1;22;0;22;0;py
+2026-06-24;14:10:08;6;Wednesday;14;py-playground;8ebdb337c5;another heart;0;1;23;0;23;0;py
+2026-06-24;14:24:21;6;Wednesday;14;py-playground;31787b3d4e;colours were added;0;1;16;2;16;0;py
+2026-06-24;16:50:57;6;Wednesday;16;py-playground;5ab54ef1a6;Hofstadter heart sequence;0;1;41;0;41;0;py
+2026-06-24;16:55:20;6;Wednesday;16;py-playground;3c6afc8c1b;update;0;1;1;2;1;0;py
+2026-06-24;18:00:27;6;Wednesday;18;py-playground;3076162973;Create README.md for Python Mathematical Visualisations;0;1;97;0;0;0;md
+2026-06-24;18:09:38;6;Wednesday;18;imgabrielas;a3660ce1c3;Initial commit;0;1;16;0;0;0;md
+2026-06-24;21:59:18;6;Wednesday;21;imgabrielas;712e0c1c82;Update profile README;0;1;2;14;0;0;md
+2026-06-24;22:26:19;6;Wednesday;22;imgabrielas;0fbdb61ab3;some updates;0;1;36;2;0;0;md
+2026-06-24;22:29:01;6;Wednesday;22;imgabrielas;96baf0c681;Add assets folder;0;23;0;0;0;0;gif
+2026-06-24;22:31:25;6;Wednesday;22;imgabrielas;6c9cb05041;Update image paths in README.md;0;1;11;11;0;0;md
+2026-06-25;12:36:50;6;Thursday;12;imgabrielas;30647dee5c;Add files via upload;0;1;0;0;0;0;png
+2026-06-25;12:39:10;6;Thursday;12;imgabrielas;908db4f6e0;Update README to remove work in progress section;0;1;1;3;0;0;md
+2026-06-25;13:14:32;6;Thursday;13;imgabrielas;4331404c8a;svg icons;0;10;133;0;0;0;svg
+2026-06-25;13:16:24;6;Thursday;13;imgabrielas;3845987cd2;Replace PNG images with SVG in README;0;1;10;10;0;0;md
+2026-06-26;15:47:35;6;Friday;15;PyPhotoBooth;2597fc085f;initial commit;0;2;348;0;331;0;md
+2026-06-26;16:50:16;6;Friday;16;PyPhotoBooth;c36eb3d032;added s to the countdown text to indicate seconds remaining, widened the gap between the photos in the strip panel from 12 to 20 pixels, added save date button which adds current date to the picture, added black white button which changes picture to B/W;0;1;94;10;94;0;py
+2026-06-26;16:56:36;6;Friday;16;PyPhotoBooth;a4fcc0c5ee;Description about buttons added;0;1;3;1;0;0;md
+2026-06-26;17:10:06;6;Friday;17;imgabrielas;3f62735e4a;Enhance README with details for project topics;0;1;36;5;0;0;md
+2026-06-26;17:11:06;6;Friday;17;imgabrielas;df106fad6e;Update README with project details and links;0;1;5;0;0;0;md
+2026-06-26;17:14:49;6;Friday;17;imgabrielas;aabbe0a7c6;Remove outdated text from README;0;1;2;1;0;0;md
+2026-06-26;17:19:10;6;Friday;17;imgabrielas;55eb6bcf2d;typo;0;1;1;1;0;0;md
+2026-06-27;15:10:16;6;Saturday;15;PyPhotoBooth;79e76d7297;frontend files added;0;4;1807;1;1807;0;other
+2026-06-27;15:54:49;6;Saturday;15;PyPhotoBooth;381f146cff;Delete frontend directory;0;2;0;1806;0;0;html
+2026-06-27;17:06:12;6;Saturday;17;PyPhotoBooth;f4490adc67;small visual changes, frame colour replaced with yellow, quit button added, font changed, preview look, add custom text;0;1;264;239;264;0;py
+2026-06-27;18:43:08;6;Saturday;18;PyPhotoBooth;5fdeb1e34e;changed the design, added buttons functionalities;0;1;100;39;100;0;py
+2026-06-27;18:50:59;6;Saturday;18;PyPhotoBooth;2739eeee8a;updated readme;0;1;49;8;0;0;md
+2026-06-27;18:54:18;6;Saturday;18;PyPhotoBooth;b2173a670b;typo;0;1;3;4;0;0;md
+2026-06-28;12:21:57;6;Sunday;12;In-data-we-trust;7e4665ecd2;adding data cleaning exercise;0;3;499;0;0;1;csv
+2026-06-28;12:26:52;6;Sunday;12;In-data-we-trust;40455c53ad;Move files do dedicated folder;0;4;0;0;0;1;csv
+2026-06-28;12:36:35;6;Sunday;12;In-data-we-trust;67b0f1780a;readme update;0;2;37;0;0;0;other
+2026-06-28;12:58:03;6;Sunday;12;imgabrielas;2270cd6e6e;Update README with DataAnalysisPractice link;0;1;1;1;0;0;md
+2026-06-29;21:25:27;6;Monday;21;F1-Enthusiast;b706b885a1;Formula 1 EDA;0;1;12474;0;0;0;other
+2026-06-29;21:27:50;6;Monday;21;F1-Enthusiast;50227a81da;change of file name;0;1;0;0;0;1;ipynb
+2026-06-29;21:37:03;6;Monday;21;F1-Enthusiast;d2d18d24c9;readme update;0;1;111;0;0;0;md
+2026-06-29;21:39:34;6;Monday;21;imgabrielas;07b3498e08;Add Formula1-Data-Analysis link to README;0;1;1;0;0;0;md
+2026-06-30;19:24:28;6;Tuesday;19;py-playground;24d297cd79;sorting files;0;9;121;0;121;0;py
+2026-06-30;19:29:01;6;Tuesday;19;py-playground;0afdf59e49;readme to tutrle street crossing game;0;1;37;0;0;0;md
+2026-06-30;19:34:04;6;Tuesday;19;py-playground;6e469e3567;main repo readme;0;1;15;0;0;0;md
+2026-07-01;17:29:54;7;Wednesday;17;Legally-Blonde-ESP32;cecfc5f3ac;ESP32 project;0;62;185;0;57;0;bmp
+2026-07-01;17:34:20;7;Wednesday;17;Legally-Blonde-ESP32;cd3ab4e92a;typo;0;1;1;1;0;0;md
+2026-07-01;17:39:28;7;Wednesday;17;imgabrielas;ac7afd54d8;Add Legally Blonde ESP32 project link to README;0;1;1;0;0;0;md
+2026-07-01;22:35:28;7;Wednesday;22;imgabrielas;041f03e538;Add files via upload;0;1;0;0;0;0;png
+2026-07-01;22:35:53;7;Wednesday;22;imgabrielas;04eb738433;Update banner image in README.md;0;1;1;1;0;0;md
+2026-07-02;13:49:23;7;Thursday;13;F1-Enthusiast;b8e64ad9fc;monaco weekend data for specific race analysis;0;57;451;0;0;1;ff1pkl
+2026-07-02;14:32:08;7;Thursday;14;F1-Enthusiast;41d3958de4;checking time stamps in Quali;0;1;1083;0;0;1;ipynb
+2026-07-02;14:36:56;7;Thursday;14;F1-Enthusiast;3df745d28f;lol;0;2;1;0;0;0;other
+2026-07-02;16:37:40;7;Thursday;16;F1-Enthusiast;de8142d49b;Delete monaco2026/monaco26.ipynb;0;1;0;338;0;1;ipynb
+2026-07-02;16:38:33;7;Thursday;16;F1-Enthusiast;c299b04141;";)";0;1;338;0;0;1;ipynb
+2026-07-02;16:59:26;7;Thursday;16;F1-Enthusiast;7e51197e15;adding q1-q2-q3 improvement;0;5;327;272;0;2;other
+2026-07-02;17:51:47;7;Thursday;17;How-To-Make-ML;cb07bcba5a;pretty neuron;0;9;923;0;230;1;png
+2026-07-02;17:55:42;7;Thursday;17;How-To-Make-ML;d9ca8c7755;gif changed;0;4;2;2;0;1;other
+2026-07-02;17:57:40;7;Thursday;17;How-To-Make-ML;65d0f99b2f;git moved back;0;4;3;1;0;1;other
+2026-07-02;18:06:54;7;Thursday;18;How-To-Make-ML;0be0ec0b37;readme update;0;2;94;0;0;0;other
+2026-07-02;18:10:42;7;Thursday;18;imgabrielas;eadbb0fd15;Update README with How-To-Make-ML link;0;1;1;1;0;0;md
+2026-07-02;19:38:37;7;Thursday;19;How-To-Make-ML;d97d225027;repo readme;0;3;17;0;0;0;other
+2026-07-03;21:18:32;7;Friday;21;How-To-Make-ML;335950b47f;adding knn exercise;0;4;3628;2;0;1;md
+2026-07-03;21:29:26;7;Friday;21;How-To-Make-ML;7dff2e37a2;readme's update;0;2;21;2;0;0;md
+2026-07-03;22:32:25;7;Friday;22;How-To-Make-ML;1bab1dfac2;update;0;1;54;52;0;1;ipynb
+2026-07-03;22:37:05;7;Friday;22;How-To-Make-ML;289cebcef2;figures folder;0;3;1;1;0;1;png
+2026-07-04;22:46:23;7;Saturday;22;How-To-Make-ML;1d0886fc7b;gif;0;4;54;54;0;1;png
+2026-07-04;22:51:26;7;Saturday;22;How-To-Make-ML;6e4127cbbc;readme update;0;1;5;1;0;0;md
+2026-07-05;22:15:56;7;Sunday;22;How-To-Make-ML;c117dfce37;k-means;0;2;38076;0;0;1;ipynb
+2026-07-05;22:19:45;7;Sunday;22;How-To-Make-ML;4714cd20f9;figures folder;0;7;0;0;0;0;png
+2026-07-05;22:22:23;7;Sunday;22;How-To-Make-ML;f33ece32d0;readme update;0;1;32;0;0;0;md
+2026-07-05;22:24:59;7;Sunday;22;How-To-Make-ML;81f561e064;readme update;0;2;1;0;0;0;other
+2026-07-06;17:03:48;7;Monday;17;py-playground;3a3654fc32;spider drawing;0;3;144;0;144;0;other
+2026-07-06;17:08:32;7;Monday;17;py-playground;1f5d8ebba1;readme update;0;1;11;0;0;0;md
+2026-07-07;23:53:48;7;Tuesday;23;How-To-Make-ML;3180ddf242;notebook and data;0;5;100001;0;0;1;other
+2026-07-07;23:59:36;7;Tuesday;23;How-To-Make-ML;fd2d7dd10c;rename repo;0;12;1116;0;0;3;png
+2026-07-08;00:47:30;7;Wednesday;0;How-To-Make-ML;ca39102369;work in progress;0;1;4;879;0;1;ipynb
+2026-07-08;00:49:04;7;Wednesday;0;How-To-Make-ML;3038564749;";)";0;1;5604;7;0;1;ipynb
+2026-07-08;23:47:45;7;Wednesday;23;How-To-Make-ML;21e7b135a7;figures;0;3;0;0;0;0;png
+2026-07-09;00:29:43;7;Thursday;0;How-To-Make-ML;2f890b44ed;readme update and figures;0;5;341;44;0;1;png
+2026-07-10;22:59:31;7;Friday;22;How-To-Make-ML;5a6d7cb349;changed plotly to seaborn;0;7;132;937;0;2;ipynb
+2026-07-10;23:02:14;7;Friday;23;How-To-Make-ML;dfce6f07cc;change to seaborn;0;3;191;1949;0;1;png
+2026-07-10;23:02:58;7;Friday;23;How-To-Make-ML;2ac3af7ba9;change to seaborn;0;2;0;0;0;0;png
+2026-07-10;23:05:52;7;Friday;23;How-To-Make-ML;2c5098884b;";)";0;3;0;0;0;0;png
+2026-07-10;23:38:22;7;Friday;23;py-playground;17644f4b3b;fibonacci sequence drawing;0;2;84;0;84;0;other
+2026-07-10;23:39:20;7;Friday;23;py-playground;5a4fc7b6f9;readme update;0;1;3;0;0;0;md
+2026-07-10;23:41:18;7;Friday;23;How-To-Make-ML;b2f77842e1;lol;0;3;150;157;0;1;other
+2026-07-10;23:48:22;7;Friday;23;How-To-Make-ML;f84d3f1fa5;fix;0;2;0;0;0;0;other
+2026-07-11;18:23:07;7;Saturday;18;py-playground;72233ec105;sudoku solver;0;2;1;0;0;0;other
+2026-07-11;18:25:08;7;Saturday;18;py-playground;3bba65a171;fibonacci to math drawings;0;2;0;0;0;0;other
+2026-07-11;18:31:09;7;Saturday;18;py-playground;1e3d7ac0ae;sudoku solver;0;2;0;0;0;0;other
+2026-07-11;18:35:12;7;Saturday;18;py-playground;276799e8e1;Remove empty Sudoku folder;0;2;0;1;0;0;other
+2026-07-11;18:36:58;7;Saturday;18;py-playground;5115e60b15;sudoku solver;0;2;75;0;75;0;other
+2026-07-11;18:39:43;7;Saturday;18;py-playground;cc2f8f2b28;readme update;0;3;40;3;0;0;md
+2026-07-12;13:34:11;7;Sunday;13;Sephora;ffcfd475b9;Initial commit;0;3;2;0;0;0;other
+2026-07-12;13:35:59;7;Sunday;13;Sephora;ffb844fb79;outline;0;1;355;0;0;0;md
+2026-07-12;13:37:11;7;Sunday;13;Sephora;2350897b01;Delete requirements.txt;0;1;0;0;0;0;txt
+2026-07-12;13:37:52;7;Sunday;13;Sephora;f224ec34fa;Add files via upload;0;2;8496;0;0;0;csv
+2026-07-12;13:39:13;7;Sunday;13;Sephora;97e9afef1c;Delete data directory;0;1;0;8496;0;0;csv
+2026-07-12;14:03:14;7;Sunday;14;Sephora;a0dec695e3;notebook and readme update;0;2;1206;0;0;1;ipynb
+2026-07-12;14:16:12;7;Sunday;14;Sephora;379048a12d;data fix;0;1;4;592;0;1;ipynb
+2026-07-12;14:17:13;7;Sunday;14;Sephora;a4f4aefb48;fix;0;1;287;18;0;1;ipynb
+2026-07-12;19:39:23;7;Sunday;19;Sephora;f0c8e5fe18;eda;0;1;2878;158;0;1;ipynb
+2026-07-12;19:41:00;7;Sunday;19;imgabrielas;84f12c3407;Add Sephora link to README;0;1;1;0;0;0;md
+2026-07-12;19:52:22;7;Sunday;19;Sephora;8f8d158370;eda fix;0;1;38;160;0;1;ipynb
+2026-07-14;15:22:47;7;Tuesday;15;Sephora;7aaba46860;export clean data locally;0;2;69;396;0;1;other
+2026-07-14;15:32:30;7;Tuesday;15;Sephora;85c582a79e;gitignore update;0;1;6;2;0;0;other
+2026-07-14;15:33:29;7;Tuesday;15;Sephora;33bfc0d524;gitignore update;0;1;2;1;0;0;other
+2026-07-16;18:18:01;7;Thursday;18;PyPhotoBooth;e38de2ea96;requirements;0;2;5;0;0;0;other
+2026-07-16;18:26:57;7;Thursday;18;Sephora;551fb864ef;requirements;0;1;7;0;0;0;txt
+2026-07-16;20:43:36;7;Thursday;20;Sephora;c017bce8d7;product prediction;0;3;5586;0;0;1;other
+2026-07-16;21:07:58;7;Thursday;21;How-To-Make-ML;64d92449f3;update;0;2;158;106;0;1;other
+2026-07-17;10:59:10;7;Friday;10;How-To-Make-ML;2b7db99b94;Delete K-means_Accidents/figures directory;0;6;0;0;0;0;png
+2026-07-17;10:59:38;7;Friday;10;How-To-Make-ML;cd96add6a4;Remove figures section from README.md;0;1;0;11;0;0;md
+2026-07-17;10:59:59;7;Friday;10;How-To-Make-ML;40c61bbfb9;Delete K-means_Spotify/figures directory;0;5;0;0;0;0;png
+2026-07-17;11:00:19;7;Friday;11;How-To-Make-ML;9e9ae9bc4a;Remove figures section from README.md;0;1;0;10;0;0;md
+2026-07-17;11:00:40;7;Friday;11;How-To-Make-ML;ebf61960c3;Delete KNN_Classifier/figures directory;0;6;0;0;0;0;png
+2026-07-17;11:01:00;7;Friday;11;How-To-Make-ML;da89744fe8;Update README by removing figures section;0;1;0;4;0;0;md
+2026-07-17;12:36:57;7;Friday;12;How-To-Make-ML;3efd550c98;cat data encoding exercise;0;4;1600;0;0;2;ipynb
+2026-07-18;16:12:49;7;Saturday;16;Not-So-Small-ML;f592410818;first commit;0;1;1;0;0;0;md
+2026-07-18;17:36:58;7;Saturday;17;Not-So-Small-ML;4f209ca574;data cleaning;0;5;6430;0;0;1;csv
+2026-07-18;19:15:57;7;Saturday;19;Not-So-Small-ML;6c0903f735;finished for now??;0;2;4741;96;0;1;other
+2026-07-18;19:18:05;7;Saturday;19;Not-So-Small-ML;a3a937977d;readme update;0;1;131;1;0;0;md
+2026-07-18;19:20:17;7;Saturday;19;imgabrielas;d8b9c4c0df;Update links and formatting in README.md;0;1;3;2;0;0;md
+2026-07-18;23:27:08;7;Saturday;23;Not-So-Small-ML;5f7777b2da;learning curve;0;1;205;134;0;1;ipynb
+2026-07-19;13:41:01;7;Sunday;13;Not-So-Small-ML;a918175d63;02 notebook;0;4;1120;65;0;2;other
+2026-07-19;15:19:35;7;Sunday;15;Not-So-Small-ML;3e896a9b3d;progress;0;4;5083;1057;0;2;ipynb
+2026-07-19;15:29:17;7;Sunday;15;Not-So-Small-ML;d1ab57f09b;readme update;0;1;34;58;0;0;md
+2026-07-19;15:31:09;7;Sunday;15;Not-So-Small-ML;5ce2a1c1de;fix;0;1;5;5;0;0;md
+2026-07-19;22:53:46;7;Sunday;22;Not-So-Small-ML;614e8645bb;model tuning;0;2;117;3;0;1;ipynb
+2026-07-20;21:49:01;7;Monday;21;imgabrielas;f9d06d5563;Fix project titles formatting in README;0;1;4;2;0;0;md
+2026-07-21;17:37:16;7;Tuesday;17;F1-Enthusiast;73753da7cb;notebook;0;4;3147;0;0;1;other
+2026-07-21;20:37:27;7;Tuesday;20;F1-Enthusiast;325a079436;measures;0;1;609;201;0;1;ipynb
+2026-07-21;20:40:10;7;Tuesday;20;F1-Enthusiast;ef34a85fc3;readme update;0;1;34;2;0;0;md
+2026-07-21;20:47:54;7;Tuesday;20;F1-Enthusiast;cbfa401609;requirements;0;1;7;0;0;0;txt
+2026-07-21;22:37:45;7;Tuesday;22;F1-Enthusiast;eb285c4e48;typo;0;2;2;2;0;1;md
+2026-07-21;22:53:00;7;Tuesday;22;imgabrielas;6c25488893;gif script;0;31;328;0;190;0;svg
+2026-07-22;15:58:19;7;Wednesday;15;F1-Enthusiast;6992ac663f;Remove orphaned submodule reference;0;1;0;1;0;0;other
+2026-07-22;21:06:51;7;Wednesday;21;cv-hand-tracking;a886bce106;first commit;0;1;1;0;0;0;md
+2026-07-22;21:15:57;7;Wednesday;21;cv-hand-tracking;003f29653f;Add main.py and .gitignore, exclude venv and IDE files;0;2;123;0;120;0;other
+2026-07-22;22:50:05;7;Wednesday;22;cv-hand-tracking;e159198f9b;fixes;0;2;141;28;126;0;py
+2026-07-22;22:53:38;7;Wednesday;22;cv-hand-tracking;d18d0d8ccf;readme update;0;1;38;0;0;0;md
+2026-07-22;22:55:05;7;Wednesday;22;cv-hand-tracking;5b43226a62;fix;0;1;1;1;1;0;py
+2026-07-22;22:55:24;7;Wednesday;22;imgabrielas;7bb97bac8b;Add Hand Tracker link to README;0;1;1;0;0;0;md
+2026-07-23;22:50:02;7;Thursday;22;How-To-Make-ML;4904f1a848;repo updates;0;8;376;1;0;1;other
+2026-07-24;10:47:17;7;Friday;10;How-To-Make-ML;90a59e86b4;initial;0;5;421;0;0;2;ipynb
+2026-07-24;17:40:45;7;Friday;17;How-To-Make-ML;3e15b525b6;";)";0;1;0;0;0;0;other
+2026-07-24;17:54:57;7;Friday;17;How-To-Make-ML;6f623b2581;update;0;1;105;4;0;1;ipynb
+2026-07-24;18:16:07;7;Friday;18;How-To-Make-ML;2cba9db3a1;update;0;1;402;0;0;1;ipynb
+2026-07-24;18:24:26;7;Friday;18;How-To-Make-ML;ff234c7635;readme update;0;1;23;0;0;0;md
+2026-07-24;18:25:46;7;Friday;18;How-To-Make-ML;db16ab512e;fix;0;2;1;5;0;1;md
+2026-07-24;18:28:16;7;Friday;18;How-To-Make-ML;6ced0cea6f;Revise README for notebook.ipynb updates;0;1;1;1;0;0;md
+2026-07-24;18:28:33;7;Friday;18;How-To-Make-ML;73fe5577ed;Fix typo in README regarding exercise notebook;0;1;1;1;0;0;md
+2026-07-25;23:31:16;7;Saturday;23;F1-Enthusiast;a610a1aa48;update;0;3;32;26;0;0;other
+2026-07-25;23:33:06;7;Saturday;23;Amazon-sales;81b0dcf96b;first commit;0;1;1;0;0;0;md
+2026-07-25;23:49:30;7;Saturday;23;Amazon-sales;5247c0cb4b;initial files;0;2;286;0;0;1;ipynb
+2026-07-25;23:51:18;7;Saturday;23;imgabrielas;8bae2e9f2c;Add Amazon Sales project link to README;0;1;2;1;0;0;md
+2026-07-25;23:54:30;7;Saturday;23;Amazon-sales;98df361dab;";)";0;1;361;0;0;1;ipynb
+2026-07-26;23:54:39;7;Sunday;23;Amazon-sales;b9b2a44fa5;update;0;1;824;28;0;1;ipynb
+2026-07-27;16:31:39;7;Monday;16;Amazon-sales;6e6dd53d6e;notebook;0;3;2239;156;0;1;md
+2026-07-28;22:42:51;7;Tuesday;22;imgabrielas;1811c6ec51;Fix formatting in project description;0;1;1;1;0;0;md
+2026-07-29;14:05:50;7;Wednesday;14;F1-Enthusiast;ded63ec897;update;0;3;698;402;0;1;other
+2026-07-30;22:02:49;7;Thursday;22;Biometry;6a70c9812f;first commit;0;1;1;0;0;0;md
+2026-07-30;22:59:09;7;Thursday;22;Biometry;218ed4d890;face recognition begin;0;16;35848;0;0;1;jpg
+2026-07-30;23:06:54;7;Thursday;23;Biometry;19d9574a4c;fix;0;4;24;0;0;0;other
+2026-07-30;23:10:01;7;Thursday;23;imgabrielas;b369fdfb3e;Add Biometry project links to README;0;1;3;1;0;0;md
+2026-07-31;18:06:49;7;Friday;18;Biometry;0a526a5e46;finds best match;0;10;229;17;0;1;jpg
+2026-07-31;18:13:27;7;Friday;18;Biometry;7273f963d8;Delete Face-Recognition/face_recognition.ipynb;0;1;0;325;0;1;ipynb
+2026-07-31;18:15:52;7;Friday;18;Biometry;562b7fb53d;Add files via upload;0;1;330;0;0;1;ipynb
+2026-07-31;18:17:52;7;Friday;18;Biometry;9db89ab6ea;Update file paths for haarcascade and stored faces;0;1;2;2;0;1;ipynb
+2026-07-31;18:19:32;7;Friday;18;imgabrielas;5b29c86cc3;Fix formatting issues in README.md;0;1;1;1;0;0;md
+2026-08-01;22:26:40;8;Saturday;22;imgabrielas;aca1652892;Fix formatting in README about me section;0;1;1;1;0;0;md
+2026-08-02;17:49:39;8;Sunday;17;In-data-we-trust;a3466dd319;sub repo;0;0;0;0;0;0;
+2026-08-02;18:15:44;8;Sunday;18;In-data-we-trust;8ff0d2db76;analysis;0;7;165918;0;0;1;csv
+2026-08-02;18:17:42;8;Sunday;18;In-data-we-trust;cd747ae939;fix;0;1;1;2;0;0;other
+2026-08-02;23:13:25;8;Sunday;23;imgabrielas;d3dd7301fa;sorting files;0;62;2;2;0;0;svg
+2026-08-02;23:17:18;8;Sunday;23;imgabrielas;5d53da273d;Change image source paths in README.md;0;1;12;12;0;0;md
+2026-08-03;23:51:03;8;Monday;23;Sephora;ac34ef844a;notebook 6;0;3;563;0;0;1;other
+2026-08-04;13:35:48;8;Tuesday;13;Sephora;707f9ce939;continue;0;1;349;269;0;1;ipynb
+2026-08-04;14:38:07;8;Tuesday;14;Sephora;bef0378aed;update;0;1;1181;206;0;1;ipynb
+2026-08-04;14:42:32;8;Tuesday;14;Sephora;3534aba5c6;requirements update;0;1;3;0;0;0;txt
+2026-08-05;22:18:30;8;Wednesday;22;py-playground;7df0384fe7;math game;0;6;476;0;422;0;other
+2026-08-05;22:23:57;8;Wednesday;22;py-playground;bd6372503a;readme update;0;3;3;0;0;0;other
+2026-08-06;14:10:59;8;Thursday;14;Sephora;b60e60f35a;repo changes;0;3;12;22;0;1;md
+2026-08-06;23:55:55;8;Thursday;23;Sephora;f1f6349543;business case for project;0;2;42;1;0;1;other
+2026-08-06;23:58:49;8;Thursday;23;Sephora;5abdfd94e7;project outline;0;1;14;14;0;1;ipynb
+2026-08-07;00:07:24;8;Friday;0;Sephora;dcd65ab14f;business case added;0;2;166;5093;0;2;ipynb
+2026-08-07;00:08:52;8;Friday;0;imgabrielas;c3c47bd992;Update link for Sephora project in README;0;1;1;1;0;0;md
+2026-08-07;23:34:21;8;Friday;23;Sephora;3ab8be8f98;start of analysis;0;1;302;0;0;1;ipynb
+2026-08-07;23:43:26;8;Friday;23;Sephora;505bb757cf;comment;0;1;1;0;0;1;ipynb
+2026-08-08;21:38:56;8;Saturday;21;imgabrielas;51616282fc;contribution line plot;0;6;2;0;0;0;other
+2026-08-08;21:41:12;8;Saturday;21;imgabrielas;f010d76c12;update;0;1;3;0;0;0;md
+2026-08-09;23:36:03;8;Sunday;23;Sephora;7ca85efa55;feature engineering;0;2;745;1774;0;2;ipynb
+2026-08-09;23:57:13;8;Sunday;23;Sephora;0f6976dd0a;k;0;1;227;23;0;1;ipynb
+2026-08-09;23:59:54;8;Sunday;23;imgabrielas;3a980c7ba8;update;0;1;0;0;0;0;png
+2026-08-10;00:51:16;8;Monday;0;Sephora;0fee5633f9;pca;0;1;53;0;0;1;ipynb
+2026-08-10;01:41:53;8;Monday;1;Sephora;30c7aa2af3;product segmentation analysis;0;1;489;31;0;1;ipynb
+2026-08-10;12:36:41;8;Monday;12;Sephora;e578aa6a60;brand analysis;0;1;1063;0;0;1;ipynb
+2026-08-10;13:26:09;8;Monday;13;Sephora;e06c463394;conclusions;0;1;17;2;0;1;ipynb
+2026-08-11;22:27:35;8;Tuesday;22;Sephora;84d9a9cece;gitignore change;0;1;0;3;0;0;other
+2026-08-11;22:38:16;8;Tuesday;22;Sephora;69272ebcf2;business problem and objective;0;1;55;0;0;1;ipynb
+2026-08-11;22:50:31;8;Tuesday;22;Sephora;3083740d56;initial;0;1;59;7;0;1;ipynb
+2026-08-11;23:01:43;8;Tuesday;23;Sephora;a446d1f8e5; to be continued;0;1;6;0;0;1;ipynb
+2026-08-12;23:10:01;8;Wednesday;23;Sephora;a35ea0e0d6;update;0;1;1;255;0;0;md
+2026-08-13;23:20:29;8;Thursday;23;py-playground;fdc88ec12f;blue grid;0;1;14;0;14;0;py
+2026-08-13;23:22:16;8;Thursday;23;py-playground;aeb4b638aa;update;0;1;1;1;0;0;md
+2026-08-14;23:32:42;8;Friday;23;Sephora;54511dde34;feature engineering;0;2;230;7;0;1;other
+2026-08-14;23:56:06;8;Friday;23;Sephora;f659f3375e;product popularity;0;1;199;0;0;1;ipynb
+2026-08-15;20:08:01;8;Saturday;20;imgabrielas;bb63ab10ed;new toggle;0;2;6;1;0;0;md
+2026-08-15;20:15:57;8;Saturday;20;GenAI-Lab;6e6fa87347;first commit;0;1;1;0;0;0;md
+2026-08-15;20:18:46;8;Saturday;20;GenAI-Lab;05acabb13e;gemini chatbot in terminal;0;1;18;0;18;0;py
+2026-08-15;20:25:43;8;Saturday;20;GenAI-Lab;24b79c7e74;update;0;1;22;0;0;0;md
+2026-08-15;20:30:17;8;Saturday;20;GenAI-Lab;16ae6b6896;repo outline and dir project description;0;2;18;19;0;0;md
+2026-08-15;20:34:24;8;Saturday;20;imgabrielas;7cfe2072a1;graph;0;1;0;0;0;0;png
+2026-08-15;20:37:43;8;Saturday;20;imgabrielas;b1ba8a3448;update;0;2;3;1;0;0;md
+2026-08-16;23:24:41;8;Sunday;23;Sephora;3f9488259b;hidden gems;0;1;1144;29;0;1;ipynb
+2026-08-16;23:30:14;8;Sunday;23;Sephora;21677263ad;conclusions;0;1;22;0;0;1;ipynb
+2026-08-17;00:01:35;8;Monday;0;Sephora;8852e7052f;PowerBI report;0;1;0;0;0;0;pdf
+2026-08-17;21:51:55;8;Monday;21;Sephora;1c32879262;update;0;1;3;0;0;0;md
+2026-08-17;21:55:02;8;Monday;21;Sephora;3cbda384d2;update;0;1;7;0;0;0;md
+2026-08-18;23:33:35;8;Tuesday;23;imgabrielas;3de62053bb;project description;0;1;6;1;0;0;md
+2026-08-19;22:45:23;8;Wednesday;22;Sephora;80a8b43018;01 notebook report;0;4;0;0;0;0;other
+2026-08-19;22:47:30;8;Wednesday;22;Sephora;e971907733;05 pbix report;0;2;0;0;0;0;pbix
+2026-08-19;22:54:06;8;Wednesday;22;Sephora;7c6ebfa8a1;update;0;2;17;4;0;0;md
+2026-08-19;22:56:28;8;Wednesday;22;Sephora;5b992a205d;update;0;1;14;0;0;0;md
+2026-08-20;23:40:07;8;Thursday;23;Sephora;2306c29135;update;0;2;13;63;0;0;md
+2026-08-21;17:01:45;8;Friday;17;Amazon-sales;4dd9440f50;power bi sales report;0;3;0;0;0;0;pbix
+2026-08-21;17:07:28;8;Friday;17;Amazon-sales;fc28505496;update;0;1;12;3;0;0;md
+2026-08-21;17:09:23;8;Friday;17;Amazon-sales;c57b588e43;update;0;1;1;1;0;0;md
+2026-08-21;22:19:55;8;Friday;22;Sephora;cb834185e5;fix;0;1;1341;117;0;1;ipynb
+2026-08-21;22:47:25;8;Friday;22;Sephora;76011416a2;report product cat;0;2;0;0;0;0;pbix
+2026-08-21;22:55:07;8;Friday;22;Sephora;1beb1f9fdf;update;0;8;18;18;0;0;pbix
+2026-08-22;21:26:34;8;Saturday;21;How-To-Make-ML;ae4f93c68f;Delete NFM directory;0;3;0;345;0;1;ipynb
+2026-08-22;22:26:50;8;Saturday;22;How-To-Make-ML;e068c28b6c;exercise;0;2;728;0;0;1;other
+2026-08-22;23:00:15;8;Saturday;23;How-To-Make-ML;9dc62db991;conclusion;0;3;31;3;0;1;md
+2026-08-22;23:01:27;8;Saturday;23;How-To-Make-ML;9a2fda4157;update;0;1;1;1;0;0;md
+2026-08-22;23:03:04;8;Saturday;23;How-To-Make-ML;ba9dda6e8f;fix;0;1;10;2;0;1;ipynb
+2026-08-22;23:04:29;8;Saturday;23;How-To-Make-ML;58747ffcbf;update;0;1;4;1;0;0;txt
+2026-08-22;23:12:18;8;Saturday;23;imgabrielas;308667c0b9;update;0;1;2;1;0;0;md
+2026-08-22;23:16:37;8;Saturday;23;imgabrielas;4580b59b34;add;0;1;3;2;0;0;md
+2026-08-23;22:28:23;8;Sunday;22;How-To-Make-ML;c634522489;features and corr;0;1;1377;30;0;1;ipynb
+2026-08-23;22:31:36;8;Sunday;22;How-To-Make-ML;0b709ac689;update;0;1;11;1;0;0;md
+2026-08-23;22:36:00;8;Sunday;22;imgabrielas;1df13a827b;update;0;1;0;0;0;0;png
+2026-08-23;22:42:34;8;Sunday;22;imgabrielas;64a0a5c32d;update;0;1;2;1;0;0;md
+2026-08-25;16:40:45;8;Tuesday;16;How-To-Make-ML;6373b268bc;visualisation;0;11;324;0;317;0;other
+2026-08-25;16:52:19;8;Tuesday;16;How-To-Make-ML;4a0077fd14;visual;0;2;2;0;0;0;md
+2026-08-26;15:30:41;8;Wednesday;15;GenAI-Lab;56a69bf39f;fix;0;1;9;8;9;0;py
+2026-08-26;15:40:18;8;Wednesday;15;GenAI-Lab;9ab8f38010;demo;0;2;2;0;0;0;md
+2026-08-27;22:00:31;8;Thursday;22;Not-So-Small-ML;77ccc4a458;first commit;0;1;1;0;0;0;md
+2026-08-27;22:21:07;8;Thursday;22;Not-So-Small-ML;82523df2e0;loading data;0;3;669;0;0;1;other
+2026-08-27;22:24:49;8;Thursday;22;Not-So-Small-ML;9fd089dd90;update;0;1;50;1;0;0;md
+2026-08-27;22:29:08;8;Thursday;22;imgabrielas;50ca87ea2f;fix;0;1;1;2;0;0;md
+2026-08-27;22:34:40;8;Thursday;22;imgabrielas;66ea50bc07;banner;0;2;1;1;0;0;md
+2026-08-27;23:25:22;8;Thursday;23;imgabrielas;b06b880555;contribution graph script;0;2;194;2;193;0;other
+2026-08-27;23:30:52;8;Thursday;23;imgabrielas;42811c6c6e;csv;0;2;62;1;0;0;other
+2026-08-27;23:58:31;8;Thursday;23;F1-Enthusiast;f71bf17bf4;Save work before merging in data analysis repo;0;1;0;0;0;0;other
+2026-08-27;23:58:57;8;Thursday;23;F1-Enthusiast;7161a3dca5;Add 'data-analysis/' from commit 'a610a1aa48e8bdc004ac862cb3684a9f58e85db5';1;0;0;0;0;0;
+2026-08-28;00:03:05;8;Friday;0;F1-Enthusiast;02b150b873;Add gitignore for cache and data files;0;56;5;114;0;0;ff1pkl
+2026-08-28;00:06:16;8;Friday;0;F1-Enthusiast;57113748f5;dir;0;5;0;0;0;1;other
+2026-08-28;00:06:55;8;Friday;0;F1-Enthusiast;c4a82c4f20;dir;0;4;0;0;0;1;other
+2026-08-28;13:50:25;8;Friday;13;Not-So-Small-ML;63399be1b4;data;0;6;1042;12;0;1;tsv
+2026-08-28;15:55:37;8;Friday;15;Not-So-Small-ML;f03be75179;model evaluation;0;3;63;815;0;1;other
+2026-08-28;15:57:44;8;Friday;15;Not-So-Small-ML;bb62d7cec2;file tree;0;5;1;906;0;0;tsv
+2026-08-29;23:25:03;8;Saturday;23;imgabrielas;9fd0cadd57;fix;0;1;2;3;0;0;md
+2026-08-29;23:53:41;8;Saturday;23;F1-Enthusiast;ca96fc1284;lol;0;2;3;0;0;0;other
+2026-08-29;23:54:30;8;Saturday;23;F1-Enthusiast;f7bfdc9f02;fix;0;1;0;0;0;0;other
+2026-08-29;23:55:33;8;Saturday;23;F1-Enthusiast;3ec77fff52;visualisations;0;10;0;0;0;0;png
+2026-08-29;23:56:14;8;Saturday;23;F1-Enthusiast;940a96caf2;update;0;2;19;100;0;0;other
+2026-08-29;23:57:13;8;Saturday;23;F1-Enthusiast;9ef8074d6c;update;0;2;28;0;0;0;other
+2026-08-30;16:55:48;8;Sunday;16;Not-So-Small-ML;009fee30b2;update;0;3;12;0;0;0;other
+2026-08-31;23:17:07;8;Monday;23;imgabrielas;352414033c;.csv;0;4;9;1;0;0;other
+2026-08-31;23:29:06;8;Monday;23;imgabrielas;e45fd41eab;graph;0;2;8;5;8;0;png
+2026-09-01;19:05:20;9;Tuesday;19;Not-So-Small-ML;1f5d9ad8f7;notebook;0;1;0;1;0;0;other
+2026-09-01;19:06:39;9;Tuesday;19;Not-So-Small-ML;8e5a2e01b0;notebook solution;0;1;13709;0;0;1;ipynb
+2026-09-01;19:08:10;9;Tuesday;19;Not-So-Small-ML;f8b52e4189;fix;0;1;33;97;0;1;ipynb
+2026-09-01;19:14:20;9;Tuesday;19;Not-So-Small-ML;587a03ca62;fix;0;1;79;275;0;1;ipynb
+2026-09-02;22:43:40;9;Wednesday;22;imgabrielas;dde234fa95;description;0;2;2;2;0;0;other
+2026-09-02;23:14:54;9;Wednesday;23;imgabrielas;998d869a62;qr;0;2;7;1;0;0;md
+2026-09-03;23:09:13;9;Thursday;23;Not-So-Small-ML;ff57a1d5e7;first commit;0;1;1;0;0;0;md
+2026-09-03;23:13:16;9;Thursday;23;Not-So-Small-ML;c7785b10f1;Add 'smartphone-addiction/' from commit '587a03ca6224c7f584113ff2d660247922883196';1;0;0;0;0;0;
+2026-09-03;23:13:16;9;Thursday;23;Not-So-Small-ML;97454d2890;Add 'alzheimer/' from commit '614e8645bb1b40c20e4976a2e45eadf832383fe1';1;0;0;0;0;0;
+2026-09-03;23:22:52;9;Thursday;23;Not-So-Small-ML;d579814d60;update;0;1;26;1;0;0;md
+2026-09-03;23:24:10;9;Thursday;23;Not-So-Small-ML;0a5b20ba18;Fix link format in README;0;1;1;1;0;0;md
+2026-09-03;23:25:42;9;Thursday;23;Not-So-Small-ML;b1e2d17622;update;0;1;1;1;0;0;md
+2026-09-03;23:27:17;9;Thursday;23;Not-So-Small-ML;854b6d87f1;fix;0;1;1;1;0;0;md
+2026-09-03;23:29:15;9;Thursday;23;Not-So-Small-ML;73c7dac4ae;fix;0;1;1;1;0;0;md
+2026-09-03;23:41:16;9;Thursday;23;imgabrielas;159f5f680e;fix;0;1;8;3;0;0;md
+2026-09-04;17:32:53;9;Friday;17;imgabrielas;bb1e0c2281;update;0;1;1;1;0;0;md
+2026-09-05;21:59:02;9;Saturday;21;Not-So-Small-ML;f216fef275;update;0;1;16;0;0;0;txt
+2026-09-05;22:01:13;9;Saturday;22;Not-So-Small-ML;c4bf166e37;notebook;0;5;2457;0;0;1;other
+2026-09-05;23:22:53;9;Saturday;23;Not-So-Small-ML;3ebf8b7356;handling data;0;1;291;9;0;1;ipynb
+2026-09-05;23:29:36;9;Saturday;23;Not-So-Small-ML;8aec0f7334;update;0;1;40;0;0;0;md
+2026-09-05;23:43:59;9;Saturday;23;Not-So-Small-ML;fa45600a48;update;0;3;33;2291;0;0;other
+2026-09-05;23:45:54;9;Saturday;23;imgabrielas;f08a05eec0;fix;0;1;1;1;0;0;md
+2026-09-05;23:51:22;9;Saturday;23;Not-So-Small-ML;1f99704fa4;info;0;1;4;0;0;0;md
+2026-09-05;23:54:51;9;Saturday;23;imgabrielas;5803fdd5b0;fix;0;1;2;2;0;0;md
+2026-09-06;21:11:29;9;Sunday;21;imgabrielas;8d546e1922;csv;0;1;7;1;0;0;csv
+2026-09-06;21:21:07;9;Sunday;21;imgabrielas;6df32aa291;graph update;0;2;5;5;5;0;png
+2026-09-08;22:58:04;9;Tuesday;22;Not-So-Small-ML;312a2dc408;data;0;2;2332;26;0;1;csv
+2026-09-08;23:17:45;9;Tuesday;23;Not-So-Small-ML;589d962e30;preprocessing;0;1;456;16;0;1;ipynb
+2026-09-08;23:37:50;9;Tuesday;23;Not-So-Small-ML;18031c0855;lr;0;1;214;202;0;1;ipynb
+2026-09-08;23:42:04;9;Tuesday;23;Not-So-Small-ML;e7443a7af4;dt;0;1;151;8;0;1;ipynb
+2026-09-08;23:51:32;9;Tuesday;23;Not-So-Small-ML;82f2a28de1;gradient boost;0;1;115;7;0;1;ipynb
+2026-09-08;23:57:00;9;Tuesday;23;Not-So-Small-ML;0c9a7c63c4;model comparison;0;1;191;134;0;1;ipynb
+2026-09-08;23:58:21;9;Tuesday;23;Not-So-Small-ML;626e3c1ab6;model comparison;0;1;21;5;0;1;ipynb
+2026-09-09;00:08:49;9;Wednesday;0;Not-So-Small-ML;a3dc3e35ad;feature importance;0;1;810;371;0;1;ipynb
+2026-09-09;00:13:24;9;Wednesday;0;Not-So-Small-ML;417fa480cc;feature importance;0;1;9;1;0;1;ipynb
+2026-09-09;00:43:10;9;Wednesday;0;Not-So-Small-ML;c86084127e;todo;0;1;16;0;0;1;ipynb
+2026-09-09;14:02:02;9;Wednesday;14;Not-So-Small-ML;0e62c388ab;tuned models;0;1;359;182;0;1;ipynb
+2026-09-09;14:13:40;9;Wednesday;14;Not-So-Small-ML;c79e49d438;prediction with gb tuned;0;1;503;329;0;1;ipynb
+2026-09-09;14:28:13;9;Wednesday;14;Not-So-Small-ML;24ba2bdd8c;conclusions;0;1;16;0;0;1;ipynb
+2026-09-09;14:35:14;9;Wednesday;14;Not-So-Small-ML;45f9f6b364;update;0;1;36;2;0;0;md
+2026-09-09;16:24:26;9;Wednesday;16;Not-So-Small-ML;d985b5b465;fix;0;1;2;1;0;1;ipynb
+2026-09-10;23:17:26;9;Thursday;23;Not-So-Small-ML;95d6a32094;initinal;0;2;189;0;0;1;md
+2026-09-10;23:19:30;9;Thursday;23;Not-So-Small-ML;a6be394ce9;names;0;12;3;17890;0;2;other
+2026-09-10;23:26:34;9;Thursday;23;Not-So-Small-ML;beb12ac24a;Fix: un-embed Gold Price Prediction repo, restore missing notebooks;0;2;13449;1;0;1;other
+2026-09-10;23:31:36;9;Thursday;23;Not-So-Small-ML;5e7519d467;Fix: properly track Gold Price Prediction as regular files;0;5;4439;1;0;1;other
+2026-09-10;23:33:00;9;Thursday;23;Not-So-Small-ML;6b8dfd8839;fix;0;2;1;1;0;0;other
+2026-09-10;23:41:50;9;Thursday;23;Not-So-Small-ML;bdbd135095;loaded dataset;0;1;341;22;0;1;ipynb
+2026-09-10;23:50:15;9;Thursday;23;Not-So-Small-ML;dc454e9cf9;dataset overview;0;2;450;180;0;2;ipynb
+2026-09-10;23:58:44;9;Thursday;23;Not-So-Small-ML;a259a9f4ca;additional digging;0;2;74;3;0;2;ipynb
+2026-09-11;16:17:37;9;Friday;16;PyPhotoBooth;27316c36c9;app start screen;0;2;98;1;98;0;jpg
+2026-09-11;17:17:06;9;Friday;17;PyPhotoBooth;1c9a758a58;picture collection screen;0;3;50;35;50;0;jpg
+2026-09-11;17:23:10;9;Friday;17;PyPhotoBooth;4618098ab7;images dir;0;3;1;1;1;0;jpg
+2026-09-11;17:49:56;9;Friday;17;PyPhotoBooth;0c4d50c3ff;instruction;0;1;0;0;0;0;jpg
+2026-09-11;17:50:29;9;Friday;17;PyPhotoBooth;869392b99d;instruction main dir;0;1;0;0;0;0;jpg
+2026-09-11;17:53:35;9;Friday;17;PyPhotoBooth;bfb9fd029c;update;0;2;2;0;0;0;md
+2026-09-11;18:28:56;9;Friday;18;PyPhotoBooth;c25e4a72f3;update;0;1;5;0;0;0;md
+2026-09-11;18:44:34;9;Friday;18;PyPhotoBooth;8f3f69d035;message to user;0;2;5;2;5;0;md
+2026-09-12;19:48:11;9;Saturday;19;imgabrielas;62fa01bea7;typo;0;1;4;4;0;0;md
+2026-09-12;19:57:00;9;Saturday;19;imgabrielas;dc9780a52d;icons;0;3;17;0;0;0;other
+2026-09-12;19:58:54;9;Saturday;19;imgabrielas;bf59b760c4;fix;0;1;1;1;0;0;other
+2026-09-12;20:18:36;9;Saturday;20;imgabrielas;66d7c4fcaf;new icons;0;13;107;11;0;0;svg
+2026-09-13;23:11:26;9;Sunday;23;imgabrielas;99566cd272;graph;0;2;8;1;0;0;png
+2026-09-13;23:16:05;9;Sunday;23;imgabrielas;17158d959c;removed pictures;0;23;0;132;0;0;png
+2026-09-13;23:16:40;9;Sunday;23;imgabrielas;4c1e114255;replaced picture;0;1;1;1;0;0;md
+2026-09-13;23:18:40;9;Sunday;23;imgabrielas;a6431fcf01;more removed pictures;0;11;0;9;0;0;gif
+2026-09-13;23:19:37;9;Sunday;23;imgabrielas;c7f25f178a;graph updated;0;2;1;1;0;0;png
+2026-09-14;13:34:27;9;Monday;13;imgabrielas;d1523fcdbb;change subrepo name;0;4;0;0;0;0;jpg
+2026-09-14;13:39:04;9;Monday;13;imgabrielas;b94e890775;new file;0;2;0;0;0;0;png
+2026-09-14;13:39:38;9;Monday;13;imgabrielas;1a3500d0b4;banner;0;1;0;0;0;0;png
+2026-09-14;13:40:54;9;Monday;13;imgabrielas;c8ed8c1afd;banner swap;0;1;2;2;0;0;md
+2026-09-15;08:23:09;9;Tuesday;8;F1-Enthusiast;e78dfe4e55;NN winner prediction;0;2;53;0;0;1;md
+2026-09-15;08:26:54;9;Tuesday;8;F1-Enthusiast;d3cf9b1bcd;update;0;1;6;2;0;0;md
+2026-09-15;08:27:55;9;Tuesday;8;F1-Enthusiast;ec8e93c4d0;rename files;0;2;0;0;0;2;ipynb
+2026-09-15;08:29:14;9;Tuesday;8;F1-Enthusiast;11f2bd734d;renaming files;0;1;2;2;0;0;md
+2026-09-16;22:11:41;9;Wednesday;22;imgabrielas;486e78a3fa;link;0;1;1;1;0;0;md
+2026-09-17;23:57:00;9;Thursday;23;F1-Enthusiast;b9c6204357;imports;0;1;36;5;0;1;ipynb
+2026-09-18;00:02:57;9;Friday;0;F1-Enthusiast;7599b84e60;race and quali data;0;1;923;5;0;1;ipynb
+2026-09-18;00:18:14;9;Friday;0;imgabrielas;f1b33eadf1;changed links;0;1;12;3;0;0;md
+2026-09-18;00:24:47;9;Friday;0;Not-So-Small-ML;63f3b579b1;update;0;1;4;12;0;0;md
+2026-09-18;00:26:40;9;Friday;0;Not-So-Small-ML;c0fd0a7460;fix;0;1;1;1;0;0;md
+2026-09-18;18:23:03;9;Friday;18;Not-So-Small-ML;c5bdf4e96a;feature distribution;0;1;948;224;0;1;ipynb
+2026-09-19;11:57:43;9;Saturday;11;Not-So-Small-ML;5a7b3c36be;model;0;1;1110;92;0;1;ipynb
+2026-09-19;12:01:23;9;Saturday;12;Not-So-Small-ML;267289209e;update;0;1;290;132;0;1;ipynb
+2026-09-19;12:07:03;9;Saturday;12;Not-So-Small-ML;773a32dc15;model comparison;0;1;408;133;0;1;ipynb
+2026-09-19;12:34:46;9;Saturday;12;Not-So-Small-ML;cfe3e44c7c;dupplicates dropped;0;2;497;144;0;1;md
+2026-09-19;13:03:01;9;Saturday;13;Not-So-Small-ML;0ecb9f67d0;summary;0;1;19;2;0;0;md
+2026-09-19;13:08:22;9;Saturday;13;Not-So-Small-ML;dfe00b7423;update final ROC;0;3;211;157;0;1;md
+2026-09-20;21:24:19;9;Sunday;21;imgabrielas;3c1d909492;csv;0;1;8;1;0;0;csv
+2026-09-20;21:24:59;9;Sunday;21;imgabrielas;f7f13d6686;graph;0;1;0;0;0;0;png
+2026-09-21;22:41:52;9;Monday;22;Grey_Matter_Multiplication;93ff8ab4a6;first commit;0;1;1;0;0;0;md
+2026-09-21;23:06:36;9;Monday;23;Grey_Matter_Multiplication;59ee1163e6;cloud classification set;0;964;329;0;0;1;jpg
+2026-09-21;23:09:50;9;Monday;23;Grey_Matter_Multiplication;6f0aeb6c46;organising repo;0;966;0;0;0;1;jpg
+2026-09-21;23:13:24;9;Monday;23;Grey_Matter_Multiplication;13de05ca73;update;0;967;14;1;0;0;jpg
+2026-09-22;23:38:47;9;Tuesday;23;Grey_Matter_Multiplication;b238d6e12b;name change;0;968;4;1;0;1;jpg
+2026-09-22;23:39:48;9;Tuesday;23;Grey_Matter_Multiplication;9a5e4b842e;rnn exercise;0;1;37;0;0;1;ipynb
+2026-09-22;23:49:37;9;Tuesday;23;Grey_Matter_Multiplication;827c9320c6;update;0;3;140267;8;0;1;csv
+2026-09-22;23:50:58;9;Tuesday;23;Grey_Matter_Multiplication;1f9c5f3f5f;fix;0;1;1;1;0;1;ipynb
+2026-09-23;22:26:03;9;Wednesday;22;Grey_Matter_Multiplication;c52a84885b;loading data;0;3;36;140260;0;1;csv
+2026-09-23;22:29:30;9;Wednesday;22;Grey_Matter_Multiplication;47e823c9a9;checking dataset;0;1;232;2;0;1;ipynb
+2026-09-23;22:39:13;9;Wednesday;22;Grey_Matter_Multiplication;f54234a5ca;visualisation;0;1;72;5;0;1;ipynb
+2026-09-23;22:46:43;9;Wednesday;22;Grey_Matter_Multiplication;7a1b833a8a;train test;0;1;58;1;0;1;ipynb
+2026-09-23;22:59:42;9;Wednesday;22;Grey_Matter_Multiplication;f5fb9bfa0d;data preprocessing;0;1;90;5;0;1;ipynb
+2026-09-23;23:23:00;9;Wednesday;23;Grey_Matter_Multiplication;22d7ad59b7;update;0;1;110;1;0;1;ipynb
+2026-09-23;23:36:25;9;Wednesday;23;Grey_Matter_Multiplication;971c8d00f3;model architecture;0;1;82;4;0;1;ipynb
+2026-09-23;23:40:44;9;Wednesday;23;Grey_Matter_Multiplication;f19214abda;update;0;1;20;0;0;1;ipynb
+2026-09-24;11:53:11;9;Thursday;11;Grey_Matter_Multiplication;53bb328159;training;0;1;55;5;0;1;ipynb
+2026-09-24;12:08:05;9;Thursday;12;Grey_Matter_Multiplication;d4b52bf21b;training;0;1;164;72;0;1;ipynb
+2026-09-24;12:33:38;9;Thursday;12;Grey_Matter_Multiplication;f12751326e;model eval;0;2;3760;91;0;1;csv
+2026-09-24;12:40:05;9;Thursday;12;Grey_Matter_Multiplication;2c3b0cc23f;plot;0;1;57;0;0;1;ipynb
+2026-09-24;14:26:00;9;Thursday;14;Grey_Matter_Multiplication;cf4354c538;training loss visualisation;0;1;110;4;0;1;ipynb
+2026-09-24;14:43:22;9;Thursday;14;Grey_Matter_Multiplication;3f7581dd32;animation;0;217;3793;1;310;1;mp4
+2026-09-24;14:44:36;9;Thursday;14;Grey_Matter_Multiplication;2f868e4852;remove media and mp4;0;211;0;3479;0;0;mp4
+2026-09-24;14:46:58;9;Thursday;14;Grey_Matter_Multiplication;250ae2fc1e;update;0;1;13;0;0;0;md
+2026-09-24;14:50:37;9;Thursday;14;Grey_Matter_Multiplication;59b24d97e2;update;0;1;22;4;0;0;md
+2026-09-24;15:05:45;9;Thursday;15;Grey_Matter_Multiplication;cb0269d664;cnn animation;0;5;454;0;450;0;other
+2026-09-24;15:07:53;9;Thursday;15;Grey_Matter_Multiplication;59dbff093e;fix;0;3;6;2;0;0;md
+2026-09-24;15:19:00;9;Thursday;15;Grey_Matter_Multiplication;07d43e4bc1;fix;0;128;3149;7;12;0;mp4
+2026-09-24;15:19:31;9;Thursday;15;Grey_Matter_Multiplication;74238998e3;remove media folder];0;124;0;3137;0;0;mp4
+2026-09-25;23:21:31;9;Friday;23;Grey_Matter_Multiplication;4d672a2d8c;LSTM cell;0;1;195;59;0;1;ipynb
+2026-09-25;23:26:22;9;Friday;23;Grey_Matter_Multiplication;a06a715779;GRU cell;0;1;132;35;0;1;ipynb
+2026-09-25;23:28:32;9;Friday;23;Grey_Matter_Multiplication;04e3131f66;update;0;1;6;0;0;1;ipynb
+2026-09-25;23:33:19;9;Friday;23;Grey_Matter_Multiplication;a7b6d0bc3a;results;0;1;75;6;0;1;ipynb
+2026-09-25;23:39:46;9;Friday;23;Grey_Matter_Multiplication;5c80347aac;final comparison LSTM and GRU;0;1;11;0;0;1;ipynb
+2026-09-26;23:14:54;9;Saturday;23;Grey_Matter_Multiplication;a09790dcaf;lstm and gru cell update;0;1;4;0;0;0;md
+2026-09-26;23:44:14;9;Saturday;23;Grey_Matter_Multiplication;fb8aa9a9f9;update;0;1;6;0;0;0;md
+2026-09-27;22:21:15;9;Sunday;22;imgabrielas;2ed1795fc3;css logs;0;1;8;1;0;0;csv
+2026-09-27;22:22:46;9;Sunday;22;imgabrielas;5ddac36b40;graph;0;1;0;0;0;0;png
+2026-09-29;23:09:13;9;Tuesday;23;F1-Enthusiast;fbc2339e1e;update;0;2;102;264;0;1;ipynb
+2026-09-29;23:22:33;9;Tuesday;23;F1-Enthusiast;5643f2a751;dataset;0;1;3180;661;0;1;ipynb
+2026-09-29;23:23:56;9;Tuesday;23;F1-Enthusiast;8e48d0f38e;update;0;2;16;8;0;0;md
+2026-09-29;23:29:37;9;Tuesday;23;F1-Enthusiast;2a7a30c884;ongoing;0;1;28;14;0;1;ipynb
+2026-09-29;23:35:10;9;Tuesday;23;F1-Enthusiast;de2df0a7be;shame;0;1;6;0;0;1;ipynb
+2026-09-29;23:47:49;9;Tuesday;23;F1-Enthusiast;54721be079;update;0;1;102;72;0;1;ipynb
+2026-09-30;18:19:43;9;Wednesday;18;Not-So-Small-ML;46ca3216c0;imports;0;5;256;2;0;1;other
+2026-09-30;19:05:08;9;Wednesday;19;Not-So-Small-ML;9d2dd16a1d;model;0;1;5562;2;0;1;ipynb
+2026-09-30;19:06:48;9;Wednesday;19;Not-So-Small-ML;c82cd7dc34;model comparison - base;0;1;6602;16;0;1;ipynb
+2026-09-30;19:14:48;9;Wednesday;19;Not-So-Small-ML;f42a8675b2;prediction;0;1;111;8;0;1;ipynb
+2026-09-30;19:21:56;9;Wednesday;19;Not-So-Small-ML;e2ddbdb4e9;xgb tuned;0;2;161;30;0;2;ipynb
+2026-09-30;20:23:22;9;Wednesday;20;Not-So-Small-ML;d7534dc2f5;prediction on better model;0;2;111;106;0;1;other
+2026-09-30;23:47:48;9;Wednesday;23;Not-So-Small-ML;9adcc6ea2d;update;0;2;20;1;0;0;other
+2026-09-30;23:53:11;9;Wednesday;23;imgabrielas;4f5c8f7f32;update;0;1;1;1;0;0;md
+2026-09-30;23:54:14;9;Wednesday;23;imgabrielas;96e4493ee9;fix;0;1;1;1;0;0;md
+2026-09-30;23:55:49;9;Wednesday;23;imgabrielas;a9d8c945c0;fix;0;1;1;1;0;0;md
+2026-10-01;23:54:19;10;Thursday;23;Sephora;5e956bd89d;initial;0;1;53;0;0;1;ipynb
+2026-10-01;23:58:58;10;Thursday;23;Sephora;67cfc45b29;update;0;2;21;4;0;1;ipynb
+2026-10-02;00:00:16;10;Friday;0;Sephora;4b363be3a5;fix;0;6;0;0;0;0;pbix
+2026-10-02;01:28:32;10;Friday;1;imgabrielas;2fcc83b797;update;0;1;8;1;0;0;md
+2026-10-02;01:31:24;10;Friday;1;Sephora;fb2b3cd3fa;fix;0;1;20;14;0;0;md
+2026-10-02;23:13:57;10;Friday;23;Grey_Matter_Multiplication;225d368685;initial;0;7202;52;0;0;1;jpg
+2026-10-02;23:18:32;10;Friday;23;Grey_Matter_Multiplication;7da7eefb3c;Merge remote-tracking branch 'origin/main';1;0;0;0;0;0;
+2026-10-02;23:22:29;10;Friday;23;imgabrielas;a1e2db8972;update;0;1;3;3;0;0;md
+2026-10-02;23:24:20;10;Friday;23;imgabrielas;5c93798312;update;0;1;1;1;0;0;md
+2026-10-02;23:44:54;10;Friday;23;Grey_Matter_Multiplication;9a10b85e2c;data loading;0;1;85;4;0;1;ipynb
+2026-10-02;23:53:55;10;Friday;23;Grey_Matter_Multiplication;a223c6969a;model;0;1;47;0;0;1;ipynb
+2026-10-02;23:56:28;10;Friday;23;Grey_Matter_Multiplication;bdd7857795;save;0;1;17;0;0;1;ipynb
+2026-10-03;22:31:30;10;Saturday;22;Grey_Matter_Multiplication;74978a0760;training;0;1;23;22;0;1;ipynb
+2026-10-03;22:39:55;10;Saturday;22;Grey_Matter_Multiplication;ce5d9530fb;evaluation;0;1;59;12;0;1;ipynb
+2026-10-03;22:47:27;10;Saturday;22;Grey_Matter_Multiplication;838167b0c0;visualising;0;1;45;1;0;1;ipynb
+2026-10-03;23:07:40;10;Saturday;23;Grey_Matter_Multiplication;212e440ba6;accuracy and visualisation;0;1;69;9;0;1;ipynb
+2026-10-03;23:13:02;10;Saturday;23;Grey_Matter_Multiplication;57315ffd28;update;0;1;42;1;0;0;md
+2026-10-03;23:15:27;10;Saturday;23;Grey_Matter_Multiplication;214f17fa51;cnn brain tumor project update;0;1;13;4;0;0;md
+2026-10-03;23:25:46;10;Saturday;23;Grey_Matter_Multiplication;5936fe1a43;animation;0;4;500;1;485;0;md
+2026-10-04;16:17:09;10;Sunday;16;Not-So-Small-ML;2aa8512022;new kaggle;0;3;46;0;0;1;other
+2026-10-04;16:20:36;10;Sunday;16;imgabrielas;549f40c901;update;0;1;1;1;0;0;md
+2026-10-04;21:12:36;10;Sunday;21;imgabrielas;ceaddcf548;csv data;0;1;8;1;0;0;csv
+2026-10-04;21:13:16;10;Sunday;21;imgabrielas;de58ea5080;contribution graph;0;1;0;0;0;0;png
+2026-10-04;21:28:57;10;Sunday;21;Grey_Matter_Multiplication;4ce9c1278d;conclusion and further work;0;5;17;0;0;1;other
+2026-10-04;21:30:02;10;Sunday;21;imgabrielas;549beaebcd;update;0;2;1;1;0;0;png
+2026-10-05;23:31:54;10;Monday;23;Grey_Matter_Multiplication;1689b7228f;fix;0;2;0;0;0;0;other
+2026-10-05;23:37:30;10;Monday;23;How-To-Make-ML;577ec75475;exercise;0;1;46;0;0;1;ipynb
+2026-10-06;23:00:39;10;Tuesday;23;Grey_Matter_Multiplication;2e1ecaa651;update;0;2;49;49;0;1;ipynb
+2026-10-06;23:21:27;10;Tuesday;23;Grey_Matter_Multiplication;045dfae23a;imports and essential;0;1;74;0;0;1;ipynb
+2026-10-06;23:44:20;10;Tuesday;23;Grey_Matter_Multiplication;13385ad1ac;model tuning;0;1;138;83;0;1;ipynb
+2026-10-06;23:59:23;10;Tuesday;23;Grey_Matter_Multiplication;f902112447;comments;0;1;24;3;0;1;ipynb
+2026-10-07;12:54:00;10;Wednesday;12;imgabrielas;afef0d5a90;cleaning repo projects;0;3;40;0;0;0;svg
+2026-10-07;12:59:59;10;Wednesday;12;Rabbit-Holes;a95a9883d6;first commit;0;3;1;0;0;0;md
+2026-10-07;13:23:34;10;Wednesday;13;Rabbit-Holes;d273268f94;blockchain exercise;0;1;35;0;35;0;py
+2026-10-07;13:26:13;10;Wednesday;13;Rabbit-Holes;bfeca7ac11;update;0;1;24;0;0;0;md
+2026-10-07;13:27:54;10;Wednesday;13;imgabrielas;03230adb26;link;0;1;1;1;0;0;md
+2026-10-07;13:33:37;10;Wednesday;13;Grey_Matter_Multiplication;cd023fea1c;"update CNN brain tumor model, tuning, and val accuracy; remove unnecessary checkpoint files";0;2;193;51;0;1;ipynb
+2026-10-08;23:04:20;10;Thursday;23;Sephora;2ef21f6478;data for sentiment analysis;0;2;250;28;0;2;ipynb
+2026-10-08;23:14:04;10;Thursday;23;Sephora;0eab5ae6e3;ideas;0;1;167;1;0;1;ipynb
+2026-10-08;23:59:45;10;Thursday;23;Sephora;3d178306be;add;0;1;104;65;0;1;ipynb
+2026-10-09;00:05:48;10;Friday;0;Sephora;6850af328d;?;0;1;64;78;0;1;ipynb
+2026-10-09;00:46:21;10;Friday;0;Sephora;e181e5ad12;word and sentence tokenizer;0;1;265;0;0;1;ipynb
+2026-10-09;23:27:05;10;Friday;23;Sephora;ba249b4ebe;text processing;0;1;209;1;0;1;ipynb
+2026-10-09;23:31:42;10;Friday;23;Sephora;113b5f3949;Lemmatization;0;1;97;3;0;1;ipynb
+2026-10-09;23:55:20;10;Friday;23;Sephora;2278c4bc90;bow;0;1;30;0;0;1;ipynb
+2026-10-09;23:56:10;10;Friday;23;Sephora;ff1defc014;countvectorizer;0;1;35;2;0;1;ipynb
+2026-10-09;23:57:30;10;Friday;23;Sephora;d2e56e463f;word frequency;0;1;21;5;0;1;ipynb
+2026-10-09;23:58:36;10;Friday;23;Sephora;60fd11d66a;word freq;0;1;14;0;0;1;ipynb
+2026-10-10;00:05:07;10;Saturday;0;imgabrielas;56aec7c7ef;Update README with Sephora Sentiment Analysis details;0;1;2;1;0;0;md
+2026-10-10;23:01:32;10;Saturday;23;Sephora;cd359dba5f;tfidf vectorizer;0;1;101;1;0;1;ipynb
+2026-10-10;23:18:05;10;Saturday;23;Sephora;16099f5035;tfidf heatmap;0;1;70;68;0;1;ipynb
+2026-10-10;23:26:09;10;Saturday;23;Sephora;52b158a2fd;pca visualisation;0;1;48;0;0;1;ipynb
+2026-10-10;23:27:58;10;Saturday;23;Sephora;982dbff6dd;conclusion;0;1;3;3;0;1;ipynb
+2026-10-10;23:56:09;10;Saturday;23;imgabrielas;09ce42a14f;profile views;0;1;5;0;0;0;md
+2026-10-11;00:01:02;10;Sunday;0;imgabrielas;d61de4f5b1;remove views count;0;1;1;1;0;0;md
+2026-10-11;13:35:59;10;Sunday;13;Grey_Matter_Multiplication;6160748168;fix;1;0;0;0;0;0;
+2026-10-11;13:40:14;10;Sunday;13;Grey_Matter_Multiplication;15843d6f25;file names fix;0;10;44;7;3;4;ipynb
+2026-10-11;14:02:12;10;Sunday;14;Grey_Matter_Multiplication;4cf5938d71;imports and data;0;2012;548;4;0;1;wav
+2026-10-11;14:02:51;10;Sunday;14;Grey_Matter_Multiplication;c075d4ad16;fix;0;1;1;1;0;1;ipynb
+2026-10-11;14:33:13;10;Sunday;14;Grey_Matter_Multiplication;5f77711202;data sanity check;0;1;295;2;0;1;ipynb
+2026-10-11;21:29:19;10;Sunday;21;F1-Enthusiast;a455288277;repo cleaning;0;17;13;213;0;4;png
+2026-10-11;21:39:33;10;Sunday;21;F1-Enthusiast;8df810c712;intro;0;1;65;0;0;1;ipynb
+2026-10-11;22:18:04;10;Sunday;22;F1-Enthusiast;13665dbf76;italian gp;0;2;98;3302;0;1;other
+2026-10-11;22:28:57;10;Sunday;22;F1-Enthusiast;4cfb424108;"waiting for api key ;( to work";0;1;81;16;0;1;ipynb
+2026-10-11;23:36:19;10;Sunday;23;imgabrielas;0f787fa6b9;update;0;4;9;0;0;0;other
+2026-10-11;23:38:03;10;Sunday;23;imgabrielas;8e6ef017c7;csv data;0;1;8;1;0;0;csv
+2026-10-11;23:40:13;10;Sunday;23;imgabrielas;f3b1148d38;contribution graph;0;1;0;0;0;0;png
+2026-10-11;23:41:35;10;Sunday;23;imgabrielas;abd7716b94;font fix;0;1;1;1;0;0;md
+2026-10-11;23:47:21;10;Sunday;23;imgabrielas;c3b28fa13d;font fix;0;1;4;2;0;0;md
+2026-10-11;23:49:34;10;Sunday;23;imgabrielas;1262aa75b4;font fix;0;1;3;3;0;0;md
+2026-10-11;23:55:04;10;Sunday;23;imgabrielas;1cd685107f;graph design update;0;3;10;7;9;0;png
+2026-10-12;00:27:24;10;Monday;0;Rabbit-Holes;0fcc19ab67;notebook with explenation;0;1;213;0;0;1;ipynb
+2026-10-12;00:39:15;10;Monday;0;Rabbit-Holes;267a34c601;notebook and readme update;0;2;125;1;0;1;ipynb
+2026-10-12;00:41:02;10;Monday;0;Rabbit-Holes;2ac19c71e8;typo;0;1;1;1;0;1;ipynb
+2026-10-12;16:30:15;10;Monday;16;F1-Enthusiast;a8f710de72;results;0;1;2009;29;0;1;ipynb
+2026-10-12;16:34:42;10;Monday;16;F1-Enthusiast;19c63fb610;repo restructure;0;6;0;89;0;3;ipynb
+2026-10-12;16:39:02;10;Monday;16;F1-Enthusiast;edb6863f46;ypdate;0;1;13;18;0;0;md
+2026-10-13;23:15:12;10;Tuesday;23;F1-Enthusiast;5c95592034;prediction using random forest regressor;0;1;48;17;0;1;ipynb
+2026-10-13;23:31:00;10;Tuesday;23;F1-Enthusiast;e9d2489ecb;lap time prediction;0;1;451;180;0;1;ipynb
+2026-10-13;23:36:39;10;Tuesday;23;F1-Enthusiast;a1fdd8f1e2;conclusion;0;1;14;0;0;1;ipynb
+2026-10-13;23:50:39;10;Tuesday;23;F1-Enthusiast;28fd55739c;tuning;0;1;43;32;0;1;ipynb
+2026-10-13;23:52:06;10;Tuesday;23;F1-Enthusiast;4a9e685e47;tuning;0;1;13;4;0;1;ipynb
+2026-10-13;23:54:04;10;Tuesday;23;F1-Enthusiast;2bfd5c5667;ehh tuning results;0;1;4;4;0;1;ipynb
+2026-10-14;23:15:24;10;Wednesday;23;imgabrielas;5b7706e348;link;0;1;1;1;0;0;md
+2026-10-15;22:18:06;10;Thursday;22;F1-Enthusiast;3214cf5e6b;inital imports;0;1;41;4;0;1;ipynb
+2026-10-15;22:32:49;10;Thursday;22;F1-Enthusiast;81171148e6;visualisation italianGP;0;2;83;10;0;2;ipynb
+2026-10-15;23:26:57;10;Thursday;23;F1-Enthusiast;c937b6e316;plot color;0;1;8;8;0;1;ipynb
+2026-10-16;23:30:41;10;Friday;23;Grey_Matter_Multiplication;c6610751b8;eda beginning;0;1;124;26;0;1;ipynb
+2026-10-16;23:36:53;10;Friday;23;Grey_Matter_Multiplication;fd52c3fe6b;waveform;0;1;89;7;0;1;ipynb
+2026-10-16;23:41:33;10;Friday;23;Grey_Matter_Multiplication;340407507b;spectogram;0;1;56;4;0;1;ipynb
+2026-10-16;23:44:35;10;Friday;23;Grey_Matter_Multiplication;528cefe2d4;recordings duration;0;1;84;0;0;1;ipynb
+2026-10-16;23:52:10;10;Friday;23;Grey_Matter_Multiplication;fd7e99967f;checking outlier;0;1;128;1;0;1;ipynb
+2026-10-17;22:53:13;10;Saturday;22;Grey_Matter_Multiplication;ef4d5b4642;preprocessing;0;1;97;1;0;1;ipynb
+2026-10-17;22:54:57;10;Saturday;22;Grey_Matter_Multiplication;db3db77b2c;fix length;0;1;45;1;0;1;ipynb
+2026-10-17;22:57:01;10;Saturday;22;Grey_Matter_Multiplication;cc9b8a9076;new spectograms;0;1;45;14;0;1;ipynb
+2026-10-17;23:05:56;10;Saturday;23;Grey_Matter_Multiplication;23deb8ecce;train test split;0;1;120;1;0;1;ipynb
+2026-10-17;23:07:56;10;Saturday;23;Grey_Matter_Multiplication;f551fccae3;next steps;0;1;13;0;0;1;ipynb
+2026-10-18;20:48:38;10;Sunday;20;F1-Enthusiast;8c7dd2f834;fix;0;1;51;18;0;1;ipynb
+2026-10-18;20:49:34;10;Sunday;20;F1-Enthusiast;c26212550f;remove singapore gp;0;1;0;115;0;1;ipynb
+2026-10-18;21:34:59;10;Sunday;21;imgabrielas;d672a699bc;csv log;0;1;8;1;0;0;csv
+2026-10-18;21:36:41;10;Sunday;21;imgabrielas;13c9d6e4c8;graph;0;1;0;0;0;0;png
+2026-10-18;21:37:45;10;Sunday;21;imgabrielas;d8a411f0d1;update;0;1;0;2;0;0;md
+2026-10-19;23:16:40;10;Monday;23;Grey_Matter_Multiplication;5839a53f2e;baseline model;0;1;283;80;0;1;ipynb
+2026-10-19;23:20:05;10;Monday;23;Grey_Matter_Multiplication;4f44203eec;conclusion;0;1;16;1;0;1;ipynb
+2026-10-20;14:38:29;10;Tuesday;14;imgabrielas;d93a6c07ab;info;0;1;1;1;0;0;md
+2026-10-21;23:14:29;10;Wednesday;23;Grey_Matter_Multiplication;5caf924cf6;.;0;1;1;1;0;1;ipynb
+2026-10-21;23:39:45;10;Wednesday;23;Grey_Matter_Multiplication;0704d213c6;to pytorch;0;1;110;67;0;1;ipynb
+2026-10-21;23:47:35;10;Wednesday;23;Grey_Matter_Multiplication;7675d1dcfb;fix';0;1;126;92;0;1;ipynb
+2026-10-21;23:53:16;10;Wednesday;23;Grey_Matter_Multiplication;cc83c62a2c;fix;0;1;58;578;0;1;ipynb
+2026-10-22;23:39:34;10;Thursday;23;Grey_Matter_Multiplication;c0528278cd;data dowloading;0;1;14;0;0;1;ipynb
+2026-10-22;23:41:58;10;Thursday;23;imgabrielas;575182f2ee;this weekend work;0;1;1;1;0;0;md
+2026-10-23;12:36:27;10;Friday;12;Grey_Matter_Multiplication;2ac3143431;data;0;2;9;10;0;1;other
+2026-10-23;12:40:37;10;Friday;12;Grey_Matter_Multiplication;3e22b8427b;Add EEG sleep notebook and ignore data folder;0;47;1;313;0;0;edf
+2026-10-23;12:42:17;10;Friday;12;Grey_Matter_Multiplication;50d3e1fffc;k;0;46;312;0;312;0;edf
+2026-10-23;19:39:03;10;Friday;19;Grey_Matter_Multiplication;2f9ead35b7;remove subdir;0;6;0;87;0;1;other
+2026-10-23;21:32:34;10;Friday;21;imgabrielas;89694443c5;link;0;1;0;1;0;0;md
+2026-10-23;21:38:24;10;Friday;21;imgabrielas;ac561b7db4;fix;0;2;2;4;0;0;other
+2026-10-23;21:40:31;10;Friday;21;imgabrielas;2cb1d21e57;fix;0;1;0;1;0;0;md
+2026-10-24;20:51:26;10;Saturday;20;Grey_Matter_Multiplication;eb70085df2;new;0;1;37;0;0;1;ipynb
+2026-10-24;21:00:02;10;Saturday;21;Grey_Matter_Multiplication;bc972baf3f;loading fashion dataset;0;1;131;4;0;1;ipynb
+2026-10-24;21:02:06;10;Saturday;21;Grey_Matter_Multiplication;4f1af4668f;image normalization;0;1;66;4;0;1;ipynb
+2026-10-24;21:17:55;10;Saturday;21;Grey_Matter_Multiplication;faa26d5916;model;0;1;338;0;0;1;ipynb
+2026-10-24;21:21:27;10;Saturday;21;Grey_Matter_Multiplication;d390e0f86d;model eval;0;1;198;5;0;1;ipynb
+2026-10-25;22:14:21;10;Sunday;22;Grey_Matter_Multiplication;bb9b0233f8;rename;0;1;0;0;0;1;ipynb
+2026-10-25;22:15:56;10;Sunday;22;imgabrielas;6faf119d8a;update;0;1;1;0;0;0;md
+2026-10-25;22:39:42;10;Sunday;22;imgabrielas;fabb48cf3c;logs;0;1;7;0;0;0;csv
+2026-10-25;22:40:22;10;Sunday;22;imgabrielas;429e3d7a6d;typo;0;1;1;1;0;0;md
+2026-10-25;22:40:58;10;Sunday;22;imgabrielas;758a7186fd;graph;0;1;0;0;0;0;png
+2026-10-26;23:11:26;10;Monday;23;Not-So-Small-ML;9bbb638af9;fix;0;4;75;1;0;2;other
+2026-10-26;23:13:32;10;Monday;23;Not-So-Small-ML;cfefbd8141;Stop tracking .DS_Store;0;1;0;0;0;0;other
+2026-10-26;23:15:28;10;Monday;23;Not-So-Small-ML;f562ff9f12;old file;1;0;0;0;0;0;
+2026-10-26;23:17:03;10;Monday;23;Not-So-Small-ML;5576250f61;ignored kaggle dataset;0;1;3;0;0;0;other
+2026-10-26;23:21:47;10;Monday;23;Not-So-Small-ML;b4cac90457;loading dataset;0;1;276;5;0;1;ipynb
+2026-10-26;23:22:19;10;Monday;23;Not-So-Small-ML;709b304fbe;warnings;0;1;2;0;0;1;ipynb
+2026-10-26;23:26:48;10;Monday;23;Not-So-Small-ML;dc8347c583;checking data;0;1;401;0;0;1;ipynb
+2026-10-27;23:33:36;10;Tuesday;23;Not-So-Small-ML;70ce46b215;handling missing values;0;1;379;1;0;1;ipynb
+2026-10-27;23:46:38;10;Tuesday;23;Not-So-Small-ML;ad88a02818;handling cat features;0;1;7;1;0;1;ipynb
+2026-10-27;23:49:39;10;Tuesday;23;Not-So-Small-ML;a0831c4444;renaming;0;17;5217;5217;0;6;ipynb
+2026-10-27;23:50:31;10;Tuesday;23;Not-So-Small-ML;0fbf677861;remove empty duplicated fle;0;1;0;46;0;1;ipynb
+2026-10-27;23:51:47;10;Tuesday;23;Not-So-Small-ML;ee64bba379;readme for sub repo;0;1;1;0;0;0;md
+2026-10-28;22:44:23;10;Wednesday;22;Not-So-Small-ML;c7c37f371c;ordinal and binary pipelines for data;0;1;109;3;0;1;ipynb
+2026-10-28;22:49:09;10;Wednesday;22;Not-So-Small-ML;f9119d1f80;preporcessor;0;2;54;8;0;2;ipynb
+2026-10-28;22:54:50;10;Wednesday;22;Not-So-Small-ML;0616fc0e84;train test;0;1;53;4;0;1;ipynb
+2026-10-28;22:57:15;10;Wednesday;22;Not-So-Small-ML;6cc53ecd74;split training val;0;1;38;17;0;1;ipynb
+2026-10-28;22:58:47;10;Wednesday;22;Not-So-Small-ML;3197bb3ab5;note;0;1;4;1;0;1;ipynb
+2026-10-29;23:00:18;10;Thursday;23;Not-So-Small-ML;86d4ee5569;update;0;1;50;1;0;0;md
+2026-10-29;23:02:33;10;Thursday;23;imgabrielas;b6e190ef46;link;0;1;1;0;0;0;md
+2026-10-29;23:03:03;10;Thursday;23;imgabrielas;e8768265a1;fix;0;1;1;1;0;0;md
+2026-10-30;23:39:08;10;Friday;23;Not-So-Small-ML;75a76444e4;model;0;1;25;0;0;1;ipynb
+2026-10-31;22:22:48;10;Saturday;22;Not-So-Small-ML;976629a5f4;models;0;2;4402;143;0;1;other
+2026-10-31;22:25:14;10;Saturday;22;Not-So-Small-ML;e0a6130288;submission file;0;1;654;498;0;1;ipynb
+2026-11-01;21:48:36;11;Sunday;21;Grey_Matter_Multiplication;2fa255e9ac;cnn evaluation;0;4;913;120;0;1;other
+2026-11-01;21:51:58;11;Sunday;21;Grey_Matter_Multiplication;8054004eac;speeker class;0;3;242;2;0;1;other
+2026-11-01;21:55:06;11;Sunday;21;Grey_Matter_Multiplication;908ffa8884;onclusion;0;1;141;1;0;1;ipynb
+2026-11-01;22:14:48;11;Sunday;22;In-data-we-trust;928597087d;imports and data;0;2;1173;0;0;1;ipynb
+2026-11-01;22:27:58;11;Sunday;22;In-data-we-trust;6234627851;transforming func;0;1;101;2;0;1;ipynb
+2026-11-01;22:30:09;11;Sunday;22;In-data-we-trust;8fff498521;loading func;0;1;30;1;0;1;ipynb
+2026-11-01;22:34:32;11;Sunday;22;In-data-we-trust;39de4c2283;automate;0;1;21;3;0;1;ipynb
+2026-11-01;22:39:01;11;Sunday;22;In-data-we-trust;1619c76273;pipeline;0;1;24;5;0;1;ipynb
+2026-11-01;23:29:50;11;Sunday;23;Not-So-Small-ML;5eb1e07f79;update;0;2;30;37;0;0;other
+2026-11-01;23:35:56;11;Sunday;23;imgabrielas;26ebf3c115;update;0;2;5;3;0;0;other
+2026-11-01;23:40:59;11;Sunday;23;imgabrielas;a6819a3f28;csv log;0;1;8;0;0;0;csv
+2026-11-01;23:42:36;11;Sunday;23;imgabrielas;a84bf5dada;graph;0;1;0;0;0;0;png
+2026-11-02;23:35:11;11;Monday;23;imgabrielas;72be8aea1c;ideas;0;1;4;1;0;0;md
+2026-11-02;23:38:54;11;Monday;23;imgabrielas;93a621f5bb;link;0;1;1;1;0;0;md
+2026-11-03;23:22:39;11;Tuesday;23;Not-So-Small-ML;27aad0391c;initial data;0;4;82;0;0;1;other
+2026-11-03;23:29:21;11;Tuesday;23;Not-So-Small-ML;d0d5c072a4;initial;0;1;14;1;0;1;ipynb
+2026-11-03;23:59:02;11;Tuesday;23;Not-So-Small-ML;189bf60a34;update;0;1;10;0;0;1;ipynb
+2026-11-04;00:06:17;11;Wednesday;0;Not-So-Small-ML;5a25c08de9;data ignored;0;2;5;61;0;1;other
+2026-11-04;18:12:17;11;Wednesday;18;Not-So-Small-ML;e94501c0f9;loading data;0;2;324;2;0;2;ipynb
+2026-11-04;18:14:19;11;Wednesday;18;Not-So-Small-ML;59057a6845;info;0;1;308;2;0;1;ipynb
+2026-11-05;23:04:36;11;Thursday;23;Not-So-Small-ML;775a792992;checking dataset;0;1;75;1;0;1;ipynb
+2026-11-05;23:15:30;11;Thursday;23;Not-So-Small-ML;0c21e6ab00;unique values;0;1;81;1;0;1;ipynb
+2026-11-05;23:25:10;11;Thursday;23;Not-So-Small-ML;84d51e0a5f;data preprocessing;0;1;5;2;0;1;ipynb
+2026-11-05;23:43:42;11;Thursday;23;Not-So-Small-ML;726195a4c9;fix;0;1;38;33;0;1;ipynb
+2026-11-08;20:21:27;11;Sunday;20;imgabrielas;a15f79a40f;update;0;2;1;1;0;0;other
+2026-11-08;20:23:30;11;Sunday;20;imgabrielas;f83d466584;csv log;0;1;7;0;0;0;csv
+2026-11-08;20:24:07;11;Sunday;20;imgabrielas;8552953101;graph;0;1;0;0;0;0;png
+2026-11-08;22:55:36;11;Sunday;22;PyPhotoBooth;2eb1276ae8;changing to web app;0;12;317;0;317;0;jpg
+2026-11-08;23:01:36;11;Sunday;23;PyPhotoBooth;523b68496a;update;0;1;53;0;0;0;md
+2026-11-08;23:20:05;11;Sunday;23;PyPhotoBooth;5ce6a9eeb7;save fix;0;1;105;27;105;0;js
+2026-11-08;23:26:07;11;Sunday;23;PyPhotoBooth;ff7e06f3a1;share functionality;0;1;20;13;20;0;js
+2026-11-08;23:43:14;11;Sunday;23;imgabrielas;46544baaa0;new log & graph;0;2;1;1;0;0;png
+2026-11-10;13:19:03;11;Tuesday;13;Not-So-Small-ML;e564b8ec1f;rm corrupted file;0;3;0;12651;0;1;other
+2026-11-10;13:20:47;11;Tuesday;13;Not-So-Small-ML;d5945a5040;new ile;0;1;12536;0;0;1;ipynb
+2026-11-11;19:51:23;11;Wednesday;19;imgabrielas;32529670f6;project update;0;1;2;2;0;0;md
+2026-11-11;21:43:36;11;Wednesday;21;Grey_Matter_Multiplication;8e0e762a45;rm faulty training;0;2;0;226;0;1;other
+2026-11-11;21:47:39;11;Wednesday;21;Grey_Matter_Multiplication;db42623893;initial file;0;2;38;0;0;1;other
+2026-11-11;21:57:56;11;Wednesday;21;Grey_Matter_Multiplication;8eb77a637d;checking the dataset, cleaning;0;1;498;5;0;1;ipynb
+2026-11-11;22:14:12;11;Wednesday;22;Grey_Matter_Multiplication;074c8032c4;result;0;1;381;24;0;1;ipynb
+2026-11-11;22:15:23;11;Wednesday;22;Grey_Matter_Multiplication;a6089a6f4e;notebook coment;0;1;13;9;0;1;ipynb
+2026-11-11;22:22:46;11;Wednesday;22;Grey_Matter_Multiplication;6171bae576;update repo structure;0;1;30;14;0;0;md
+2026-11-11;22:24:22;11;Wednesday;22;Grey_Matter_Multiplication;ff17013bab;readme project table update;0;1;3;0;0;0;md
+2026-11-11;22:47:10;11;Wednesday;22;Grey_Matter_Multiplication;bd81585c4c;coment on exercise;0;2;74;0;0;1;other
+2026-11-12;22:50:36;11;Thursday;22;Grey_Matter_Multiplication;a9ad68fc79;update;0;2;213;263;0;1;other
+2026-11-13;21:42:37;11;Friday;21;Not-So-Small-ML;109071ae1e;distribution;0;1;42;20;0;1;ipynb
+2026-11-13;21:45:32;11;Friday;21;Not-So-Small-ML;8de1952587;data distribution;1;0;0;0;0;0;
+2026-11-13;22:00:29;11;Friday;22;Not-So-Small-ML;caad105a91;feature engineering;0;1;387;1;0;1;ipynb
+2026-11-13;22:05:19;11;Friday;22;Not-So-Small-ML;a72270baf1;distributions;0;1;68;0;0;1;ipynb
+2026-11-13;22:12:32;11;Friday;22;Not-So-Small-ML;6fdd24175a;train test split, cat encoded and num scaled;0;1;149;4;0;1;ipynb
+2026-11-13;22:23:34;11;Friday;22;Not-So-Small-ML;365ec9fd01;model fit;0;1;173;4;0;1;ipynb
+2026-11-13;23:00:55;11;Friday;23;Not-So-Small-ML;e40a3f262f;results before tuning;0;1;308;100;0;1;ipynb
+2026-11-14;22:20:41;11;Saturday;22;Not-So-Small-ML;c4a1800a87;RF tuning interupted;0;1;67;5;0;1;ipynb
+2026-11-15;23:42:53;11;Sunday;23;imgabrielas;5d3f1a1925;csv log;0;2;7;0;0;0;other
+2026-11-15;23:43:38;11;Sunday;23;imgabrielas;6aef031b9e;graph;0;1;0;0;0;0;png
+2026-11-16;15:02:05;11;Monday;15;How-To-Make-ML;4b728a4373;practice documents;0;4;7;0;0;0;other
+2026-11-16;16:58:20;11;Monday;16;How-To-Make-ML;4e513b92b8;todays notebook;0;3;376;1;0;1;other
+2026-11-16;17:00:02;11;Monday;17;How-To-Make-ML;8689a2f53c;rm empty file;0;2;0;46;0;1;other
+2026-11-16;19:47:03;11;Monday;19;How-To-Make-ML;591d19144e;notebook;0;2;2665;51;0;1;other
+2026-11-17;13:17:30;11;Tuesday;13;TeDe-Data-Analysis;8b4c5f5d71;first commit;0;1;1;0;0;0;md
+2026-11-17;13:40:07;11;Tuesday;13;TeDe-Data-Analysis;c0aaffd318;wzor;0;3;359;0;0;1;csv
+2026-11-17;13:42:05;11;Tuesday;13;TeDe-Data-Analysis;583fc8365d;wzor 2;0;1;867;34;0;1;ipynb
+2026-11-17;13:50:01;11;Tuesday;13;TeDe-Data-Analysis;ea11e01414;contributors;0;1;7;3;0;0;md
+2026-11-17;13:51:16;11;Tuesday;13;TeDe-Data-Analysis;9dd675b5c9;structure;0;1;10;0;0;0;md
+2026-11-17;13:52:30;11;Tuesday;13;TeDe-Data-Analysis;503baa578b;fix;0;1;1;1;0;0;md
+2026-11-17;14:37:06;11;Tuesday;14;TeDe-Data-Analysis;428eda646c;zadanie w git ignore;0;2;1;0;0;0;other
+2026-11-17;14:42:32;11;Tuesday;14;TeDe-Data-Analysis;8412bd74f2;link;0;1;1;1;0;0;md
+2026-11-18;10:44:05;11;Wednesday;10;Amazon-sales;9aa733a217;Add image to README for visual enhancement;0;1;2;1;0;0;md
+2026-11-18;10:45:32;11;Wednesday;10;Sephora;8f0e5dcacd;Revise NLP & Sentiment Analysis project description;0;1;4;1;0;0;md
+2026-11-18;10:49:44;11;Wednesday;10;Sephora;a88976e2ef;Update README with project status and details;0;1;7;5;0;0;md
+2026-11-18;12:45:48;11;Wednesday;12;How-To-Make-ML;62b2fdd99d;practice notebook 2;0;3;336;34;0;2;ipynb
+2026-11-18;13:04:05;11;Wednesday;13;How-To-Make-ML;1c5ed78a01;pandas ex;0;1;1293;17;0;1;ipynb
+2026-11-18;13:11:41;11;Wednesday;13;How-To-Make-ML;33d62d95ed;sns ex;0;1;261;30;0;1;ipynb
+2026-11-19;23:35:39;11;Thursday;23;imgabrielas;0b229b62be;Add TeDe Learning by Teaching link to README;0;1;1;0;0;0;md
+2026-11-19;23:59:02;11;Thursday;23;How-To-Make-ML;ccebba4ab5;notebook;0;5;2249;6;0;1;other
+2026-11-19;23:59:32;11;Thursday;23;How-To-Make-ML;b7ccae35a6;mv data;0;2;0;0;0;0;csv
+2026-11-20;13:35:23;11;Friday;13;TeDe-Data-Analysis;5296888c98;lol;0;3;2;1;0;0;other
+2026-11-20;13:37:53;11;Friday;13;TeDe-Data-Analysis;a506d20909;xd;0;1;0;0;0;0;py
+2026-11-20;14:11:46;11;Friday;14;TeDe-Data-Analysis;519c66ff6d;zadanie;0;3;300;1;0;1;other
+2026-11-20;14:18:39;11;Friday;14;TeDe-Data-Analysis;d4f3ab0cda;ania;0;2;300;0;0;1;other
+2026-11-20;14:30:39;11;Friday;14;TeDe-Data-Analysis;d3662b3cd0;niedokonczone;0;2;647;28;0;1;other
+2026-11-20;20:21:10;11;Friday;20;F1-Enthusiast;4d9b0a0479;lap times;0;4;1962;2326;0;1;other
+2026-11-20;22:38:26;11;Friday;22;F1-Enthusiast;e889895cab;Remove API key;0;2;3817;165;0;1;other
+2026-11-21;10:01:06;11;Saturday;10;F1-Enthusiast;fb24544d32;api weather location;0;2;2;1;0;1;other
+2026-11-21;10:37:42;11;Saturday;10;F1-Enthusiast;3042ed3c2b;fix;0;1;268;269;0;1;ipynb
+2026-11-22;20:42:23;11;Sunday;20;GenAI-Lab;5bfafbb76d;ekonomek;0;5;453;1;0;1;other
+2026-11-22;20:43:50;11;Sunday;20;GenAI-Lab;099a18d5e4;rm conclusion;0;1;0;28;0;1;ipynb
+2026-11-22;20:50:35;11;Sunday;20;GenAI-Lab;891a86bfda;works!!!;0;2;743;38;0;1;other
+2026-11-22;20:55:19;11;Sunday;20;imgabrielas;f0d312a76a;csv log;0;2;7;0;0;0;other
+2026-11-22;20:55:44;11;Sunday;20;imgabrielas;97d1950a72;graph;0;1;0;0;0;0;png
+2026-11-22;22:57:46;11;Sunday;22;How-To-Make-ML;65632f63b6;Add files via upload;0;1;785;0;0;1;ipynb
+2026-11-22;22:58:52;11;Sunday;22;imgabrielas;895ba6b50d;Update contributions.csv;0;1;1;1;0;0;csv
+2026-11-22;22:59:26;11;Sunday;22;imgabrielas;67d06512d0;graph;0;2;0;0;0;0;other
+2026-11-23;15:30:05;11;Monday;15;imgabrielas;9528c1ea37;graph + csv log;0;3;1;1;0;0;other
+2026-11-23;22:53:17;11;Monday;22;Grey_Matter_Multiplication;5a63565445;typo;0;3;2;2;0;1;other
+2026-11-23;23:47:25;11;Monday;23;Grey_Matter_Multiplication;45a9f11405;confusion matrix and classification report;0;2;191;49;0;1;other
+2026-11-24;11:46:31;11;Tuesday;11;Grey_Matter_Multiplication;0f19f63a29;pytorch crash course;0;2;520;0;0;1;other
+2026-11-24;11:52:32;11;Tuesday;11;Grey_Matter_Multiplication;18694d5050;tensor operations, setting a device;0;1;32;5;0;1;ipynb
+2026-11-24;12:12:35;11;Tuesday;12;Grey_Matter_Multiplication;6237ccb303;how gradients work;0;1;142;2;0;1;ipynb
+2026-11-24;12:31:34;11;Tuesday;12;Grey_Matter_Multiplication;56d219e9d2;loading and preprocessing data;0;1;224;1;0;1;ipynb
+2026-11-24;12:47:33;11;Tuesday;12;Grey_Matter_Multiplication;17f0d78950;training, eval;0;1;159;2;0;1;ipynb
+2026-11-24;12:53:18;11;Tuesday;12;Grey_Matter_Multiplication;68abbe006b;confusion matrix;0;2;88;4;0;1;other
+2026-11-24;12:54:55;11;Tuesday;12;Grey_Matter_Multiplication;9f5b463d6b;result;0;1;10;2;0;1;ipynb
+2026-11-26;23:34:06;11;Thursday;23;Not-So-Small-ML;5a502279bf;search;0;1;120;177;0;1;ipynb
+2026-11-27;11:21:54;11;Friday;11;Not-So-Small-ML;96eb4e18bb;tuned rf results -mid;0;1;21;0;0;1;ipynb
+2026-11-27;11:29:29;11;Friday;11;Not-So-Small-ML;d9dd38592d;submission file;0;1;106;2;0;1;ipynb
+2026-11-28;19:47:09;11;Saturday;19;Not-So-Small-ML;c31469f9f4;structure update;0;2;3;2;0;0;md
+2026-11-28;19:52:05;11;Saturday;19;imgabrielas;39a3639525;readme linked projects toggle update;0;1;1;1;0;0;md
+2026-11-29;20:49:12;11;Sunday;20;Grey_Matter_Multiplication;8efa13f9b1;?;0;1;0;0;0;0;other
+2026-11-29;21:16:23;11;Sunday;21;imgabrielas;c37cea19a5;csv log;0;1;8;0;0;0;csv
+2026-11-29;21:28:24;11;Sunday;21;imgabrielas;6f829f0939;"graph ;)";0;4;7;7;6;0;other
+2026-11-30;23:05:48;11;Monday;23;imgabrielas;347f281c57;this week work;0;1;2;2;0;0;md
+2026-12-01;21:58:14;12;Tuesday;21;Not-So-Small-ML;285e00fdc0;sorting out kaggle projects;0;17;59;9;0;5;other
+2026-12-03;13:13:02;12;Thursday;13;F1-Enthusiast;a5db867af0;Remove Singapore GP notebook entry from README;0;1;0;2;0;0;md
+2026-12-04;23:42:13;12;Friday;23;Not-So-Small-ML;4117e48977;loading dataset;0;1;286;1;0;1;ipynb
+2026-12-04;23:58:50;12;Friday;23;Not-So-Small-ML;e58a3dac20;preprocessing;0;1;456;1;0;1;ipynb
+2026-12-05;15:31:40;12;Saturday;15;Not-So-Small-ML;a848441cf9;2000-2026 data for further analysis, gitignored;0;11;1;0;0;0;png
+2026-12-05;15:32:55;12;Saturday;15;Not-So-Small-ML;769aa989e7;rm /figures;0;9;0;0;0;0;png
+2026-12-09;22:35:07;12;Wednesday;22;imgabrielas;2c247209af;updated;0;1;3;2;0;0;md
+2026-12-10;23:32:45;12;Thursday;23;Not-So-Small-ML;633cf0fdfb;gold price drivers 2000-2026;0;1;57;0;0;1;ipynb
+2026-12-10;23:47:49;12;Thursday;23;Not-So-Small-ML;cf7007c20b;data;0;1;251;4;0;1;ipynb
+2026-12-10;23:52:48;12;Thursday;23;Not-So-Small-ML;144b75941b;checking dataset info;0;1;174;1;0;1;ipynb
+2026-12-10;23:57:57;12;Thursday;23;Not-So-Small-ML;7910ddd4b5;imports all;0;1;429;5;0;1;ipynb
+2026-12-11;21:24:50;12;Friday;21;Not-So-Small-ML;1736e2266b;work to continue;0;1;18;0;0;1;ipynb
+2026-12-12;23:32:50;12;Saturday;23;Big-O-My-God;d34261ac08;first commit;0;1;1;0;0;0;md
+2026-12-12;23:38:42;12;Saturday;23;Big-O-My-God;e1e7a74091;DSA horrors;0;1;104;1;0;0;md
+2026-12-12;23:43:02;12;Saturday;23;imgabrielas;02fe47ddf2;add repo link;0;1;2;1;0;0;md
+2026-12-12;23:47:54;12;Saturday;23;imgabrielas;48de62907d;csv logs;0;1;14;0;0;0;csv
+2026-12-12;23:49:11;12;Saturday;23;imgabrielas;51a4f5cada;contribution graph;0;2;0;0;0;0;other
+2026-12-14;23:46:18;12;Monday;23;Not-So-Small-ML;a32df35860;goal;0;2;20;0;0;1;other
+2026-12-15;23:19:27;12;Tuesday;23;Not-So-Small-ML;303d98b4be;mental health risk data for project;0;2;1;0;0;0;other
+2026-12-15;23:25:29;12;Tuesday;23;Not-So-Small-ML;9da19dc337;students dropout data for new project;0;3;34;0;0;1;other
+2026-12-15;23:29:14;12;Tuesday;23;Not-So-Small-ML;6ca28fd304;dataset info and licenece, data gitignored;0;1;8;0;0;0;md
+2026-12-15;23:36:58;12;Tuesday;23;Not-So-Small-ML;aac8b0f1a3;checking dataset;0;2;327;33;0;2;ipynb
+2026-12-15;23:37:54;12;Tuesday;23;Not-So-Small-ML;80f7aaa00f;file name;0;1;6;0;0;1;ipynb
+2026-12-15;23:40:39;12;Tuesday;23;Not-So-Small-ML;9b109f76c5;stat checks;0;1;571;1;0;1;ipynb
+2026-12-16;23:17:11;12;Wednesday;23;Not-So-Small-ML;7ac5b91131;next steps;0;1;20;0;0;1;ipynb
+2026-12-17;23:07:43;12;Thursday;23;imgabrielas;3fe9d78dbc;new project ides;0;1;2;0;0;0;md
+2026-12-18;11:29:25;12;Friday;11;imgabrielas;192864f8e9;Add 'Students Dropout and Academic Success' to README;0;1;1;0;0;0;md
+2026-12-19;18:00:00;12;Saturday;18;imgabrielas;4950faf436;Your message;0;1;1;0;0;0;md
+2026-12-20;18:00:00;12;Sunday;18;imgabrielas;6167530f15;typo, change to csv log;0;1;1;1;0;0;csv
+2026-12-21;22:20:47;12;Monday;22;imgabrielas;a57a3f2057;csv log;0;2;9;0;0;0;other
+2026-12-21;22:21:21;12;Monday;22;imgabrielas;304e775b54;contribution graph;0;1;0;0;0;0;png
+2026-12-21;22:28:06;12;Monday;22;imgabrielas;1a7367b8ad;csv typo 2;0;1;2;2;0;0;csv
+2026-12-21;22:28:32;12;Monday;22;imgabrielas;3e69b6d9ec;redo contribution graph;0;1;0;0;0;0;png
+2026-12-22;22:10:01;12;Tuesday;22;imgabrielas;3f059eb106;initial structure;0;1;12;0;0;0;md
+2026-12-22;22:47:45;12;Tuesday;22;imgabrielas;fa1ae43245;list;0;1;27;5;0;0;md
+2026-12-22;22:49:51;12;Tuesday;22;imgabrielas;8d3a3d0dee;sources;0;1;6;1;0;0;md
+2026-12-22;22:54:29;12;Tuesday;22;imgabrielas;daf2468266;file formating;0;1;40;32;0;0;md
+2026-12-22;22:59:28;12;Tuesday;22;imgabrielas;854035e7cd;Merge pull request #1 from imgabrielas/ideas;1;0;0;0;0;0;
+2026-12-22;23:05:19;12;Tuesday;23;imgabrielas;8695486ec2;svg icon;0;1;8;0;0;0;svg
+2026-12-22;23:09:40;12;Tuesday;23;imgabrielas;4231f196dc;ideas file link;0;1;4;0;0;0;md
+2026-12-22;23:11:08;12;Tuesday;23;imgabrielas;438b909065;update what im working on;0;1;3;6;0;0;md
+2026-12-25;23:47:56;12;Friday;23;imgabrielas;d8fb94633b;new;0;2;2;1;0;0;other
+2026-12-26;21:35:23;12;Saturday;21;imgabrielas;da5d9d3363;csv log;0;1;5;0;0;0;csv
+2026-12-26;21:35:50;12;Saturday;21;imgabrielas;5ecf0a7b49;graph;0;1;0;0;0;0;png
+2026-12-27;19:16:11;12;Sunday;19;imgabrielas;b53942c402;automation files;0;3;318;0;281;0;py
+2026-12-27;19:16:18;12;Sunday;19;imgabrielas;d827070ceb;Automate weekly contribution graph;0;3;126;7;89;0;py
+2026-12-27;19:20:45;12;Sunday;19;imgabrielas;ef0362a622;two weeks check feature;0;1;20;9;20;0;py
+2026-12-27;19:30:55;12;Sunday;19;imgabrielas;acc9158f81;rename and rm unused files;0;55;0;318;0;0;svg
+2026-12-28;02:57:39;12;Monday;2;imgabrielas;1a21717c48;bug fix;0;1;18;18;0;0;md
+2026-12-29;23:54:29;12;Tuesday;23;Not-So-Small-ML;f83390b708;split data timeseries;0;1;95;44;0;1;ipynb
+2026-12-30;23:50:56;12;Wednesday;23;imgabrielas;d87407b6c7;idea;0;1;1;0;0;0;md
+2026-12-30;23:51:55;12;Wednesday;23;imgabrielas;731e59cd29;change;0;1;6;3;0;0;md
